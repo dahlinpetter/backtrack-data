@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28T22:07",
- "history_updated": "2026-11-28T21:29",
- "live_updated": "2026-11-28T21:53",
+ "updated": "2026-11-28T22:27",
+ "history_updated": "2026-11-28T22:19",
+ "live_updated": "2026-11-28T22:13",
  "ok": true,
  "problems": [],
  "cross": [
@@ -45,11 +45,9 @@
   {
    "d": "2026-11-13",
    "trafikverket": 485,
-   "archive": 509,
+   "archive": 511,
    "only_trafikverket": [
     "1001",
-    "1188",
-    "1189",
     "1734",
     "21378"
    ],
@@ -412,7 +410,7 @@
   },
   {
    "d": "2026-11-13",
-   "hist": 557,
+   "hist": 559,
    "live": 539,
    "any": 552,
    "state": "ok"
