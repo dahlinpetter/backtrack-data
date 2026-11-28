@@ -1419231,6 +1419231,27 @@
   "train_no": 1008,
   "trip_id": "121120000383767070"
  },
+ "2026-11-28|121120000383767090|København H|arr": {
+  "agency": "110",
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Lund C",
+  "first_seen": "2026-11-28T21:13:14",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-11-28T21:13:14",
+  "max_delay_s": 0,
+  "realtime": "2026-11-28T22:11:00",
+  "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
+  "scheduled": "2026-11-28T22:11:00",
+  "start_date": "2026-11-28",
+  "station": "København H",
+  "train_no": 1144,
+  "trip_id": "121120000383767090"
+ },
  "2026-11-28|121120000383767118|Kastrup|arr": {
   "agency": "110",
   "alerts": [
@@ -1419299,16 +1419320,18 @@
  },
  "2026-11-28|121120000383767204|Kastrup|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": -80,
   "direction": "Växjö",
   "first_seen": "2026-11-28T20:33:14",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
+  "last_seen": "2026-11-28T21:13:14",
   "max_delay_s": 0,
-  "realtime": "2026-11-28T21:28:00",
+  "realtime": "2026-11-28T21:26:40",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-11-28T21:28:00",
   "start_date": "2026-11-28",
@@ -1419337,16 +1419360,18 @@
  },
  "2026-11-28|121120000383767204|Ørestad|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": -112,
   "direction": "Växjö",
   "first_seen": "2026-11-28T20:33:14",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
+  "last_seen": "2026-11-28T21:13:14",
   "max_delay_s": 0,
-  "realtime": "2026-11-28T21:21:00",
+  "realtime": "2026-11-28T21:19:08",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-11-28T21:21:00",
   "start_date": "2026-11-28",
@@ -1420213,16 +1420238,39 @@
   "train_no": 1094,
   "trip_id": "121120000383771266"
  },
+ "2026-11-28|121120000387508343|Kastrup|arr": {
+  "agency": "110",
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Kristianstad C",
+  "first_seen": "2026-11-28T21:13:14",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-11-28T21:13:14",
+  "max_delay_s": 0,
+  "realtime": "2026-11-28T21:58:00",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-11-28T21:58:00",
+  "start_date": "2026-11-28",
+  "station": "Kastrup",
+  "train_no": 1140,
+  "trip_id": "121120000387508343"
+ },
  "2026-11-28|121120000387508343|København H|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
   "delay_s": 0,
   "direction": "Kristianstad C",
   "first_seen": "2026-11-28T20:53:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
+  "last_seen": "2026-11-28T21:13:14",
   "max_delay_s": 0,
   "realtime": "2026-11-28T21:41:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
@@ -1420234,14 +1420282,16 @@
  },
  "2026-11-28|121120000387508343|Ørestad|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
   "delay_s": 0,
   "direction": "Kristianstad C",
   "first_seen": "2026-11-28T20:53:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
+  "last_seen": "2026-11-28T21:13:14",
   "max_delay_s": 0,
   "realtime": "2026-11-28T21:51:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
@@ -1421935,16 +1421985,18 @@
  },
  "2026-11-28|121120000397082949|København H|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
-  "delay_s": 48,
+  "delay_s": -143,
   "direction": "Østerport",
   "first_seen": "2026-11-28T20:13:13",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
+  "last_seen": "2026-11-28T21:13:14",
   "max_delay_s": 48,
-  "realtime": "2026-11-28T21:13:48",
+  "realtime": "2026-11-28T21:10:37",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-11-28T21:13:00",
   "start_date": "2026-11-28",
@@ -1421970,6 +1422022,69 @@
   "station": "Ørestad",
   "train_no": 1133,
   "trip_id": "121120000397082949"
+ },
+ "2026-11-28|121120000397082980|Kastrup|arr": {
+  "agency": "110",
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
+  "canceled": false,
+  "delay_s": -83,
+  "direction": "Østerport",
+  "first_seen": "2026-11-28T21:13:14",
+  "is_realtime": true,
+  "kind": "arr",
+  "last_seen": "2026-11-28T21:13:14",
+  "max_delay_s": 0,
+  "realtime": "2026-11-28T21:56:37",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-11-28T21:58:00",
+  "start_date": "2026-11-28",
+  "station": "Kastrup",
+  "train_no": 1141,
+  "trip_id": "121120000397082980"
+ },
+ "2026-11-28|121120000397082980|København H|arr": {
+  "agency": "110",
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
+  "canceled": false,
+  "delay_s": -185,
+  "direction": "Østerport",
+  "first_seen": "2026-11-28T21:13:14",
+  "is_realtime": true,
+  "kind": "arr",
+  "last_seen": "2026-11-28T21:13:14",
+  "max_delay_s": 0,
+  "realtime": "2026-11-28T22:09:55",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-11-28T22:13:00",
+  "start_date": "2026-11-28",
+  "station": "København H",
+  "train_no": 1141,
+  "trip_id": "121120000397082980"
+ },
+ "2026-11-28|121120000397082980|Ørestad|arr": {
+  "agency": "110",
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
+  "canceled": false,
+  "delay_s": -70,
+  "direction": "Østerport",
+  "first_seen": "2026-11-28T21:13:14",
+  "is_realtime": true,
+  "kind": "arr",
+  "last_seen": "2026-11-28T21:13:14",
+  "max_delay_s": 0,
+  "realtime": "2026-11-28T22:03:50",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-11-28T22:05:00",
+  "start_date": "2026-11-28",
+  "station": "Ørestad",
+  "train_no": 1141,
+  "trip_id": "121120000397082980"
  },
  "2026-11-28|121120000397083155|Kastrup|arr": {
   "agency": "110",
@@ -1423427,17 +1423542,18 @@
  "2026-11-28|121120000397337920|Kastrup|arr": {
   "agency": "110",
   "alerts": [
-   "Försening"
+   "Försening",
+   "Stopp i tågtrafiken"
   ],
   "canceled": false,
-  "delay_s": 1095,
+  "delay_s": 1347,
   "direction": "Østerport",
   "first_seen": "2026-11-28T20:33:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
-  "max_delay_s": 1095,
-  "realtime": "2026-11-28T21:46:15",
+  "last_seen": "2026-11-28T21:13:14",
+  "max_delay_s": 1347,
+  "realtime": "2026-11-28T21:50:27",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-11-28T21:28:00",
   "start_date": "2026-11-28",
@@ -1423447,16 +1423563,18 @@
  },
  "2026-11-28|121120000397337920|København H|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
-  "delay_s": 1023,
+  "delay_s": 1285,
   "direction": "Østerport",
   "first_seen": "2026-11-28T20:53:13",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
-  "max_delay_s": 1023,
-  "realtime": "2026-11-28T22:01:03",
+  "last_seen": "2026-11-28T21:13:14",
+  "max_delay_s": 1285,
+  "realtime": "2026-11-28T22:05:25",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-11-28T21:44:00",
   "start_date": "2026-11-28",
@@ -1423467,17 +1423585,18 @@
  "2026-11-28|121120000397337920|Ørestad|arr": {
   "agency": "110",
   "alerts": [
-   "Försening"
+   "Försening",
+   "Stopp i tågtrafiken"
   ],
   "canceled": false,
-  "delay_s": 1156,
+  "delay_s": 1414,
   "direction": "Østerport",
   "first_seen": "2026-11-28T20:53:13",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
-  "max_delay_s": 1156,
-  "realtime": "2026-11-28T21:54:16",
+  "last_seen": "2026-11-28T21:13:14",
+  "max_delay_s": 1414,
+  "realtime": "2026-11-28T21:58:34",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-11-28T21:35:00",
   "start_date": "2026-11-28",
@@ -1425441,16 +1425560,18 @@
  },
  "2026-11-28|121120000398364735|Kastrup|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
-  "delay_s": -81,
+  "delay_s": -137,
   "direction": "Østerport",
   "first_seen": "2026-11-28T20:13:13",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
+  "last_seen": "2026-11-28T21:13:14",
   "max_delay_s": 0,
-  "realtime": "2026-11-28T21:11:39",
+  "realtime": "2026-11-28T21:10:43",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
   "scheduled": "2026-11-28T21:13:00",
   "start_date": "2026-11-28",
@@ -1425460,16 +1425581,18 @@
  },
  "2026-11-28|121120000398364735|København H|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
-  "delay_s": -175,
+  "delay_s": 227,
   "direction": "Østerport",
   "first_seen": "2026-11-28T20:33:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
-  "max_delay_s": 0,
-  "realtime": "2026-11-28T21:25:05",
+  "last_seen": "2026-11-28T21:13:14",
+  "max_delay_s": 227,
+  "realtime": "2026-11-28T21:31:47",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
   "scheduled": "2026-11-28T21:28:00",
   "start_date": "2026-11-28",
@@ -1425479,16 +1425602,18 @@
  },
  "2026-11-28|121120000398364735|Ørestad|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
-  "delay_s": -70,
+  "delay_s": 361,
   "direction": "Østerport",
   "first_seen": "2026-11-28T20:33:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
-  "max_delay_s": 0,
-  "realtime": "2026-11-28T21:18:50",
+  "last_seen": "2026-11-28T21:13:14",
+  "max_delay_s": 361,
+  "realtime": "2026-11-28T21:26:01",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
   "scheduled": "2026-11-28T21:20:00",
   "start_date": "2026-11-28",
@@ -1425895,6 +1426020,28 @@
   "train_no": 1095,
   "trip_id": "121120000398364967"
  },
+ "2026-11-28|121120000398364996|Kastrup|arr": {
+  "agency": "110",
+  "alerts": [
+   "Inställd - Övriga avgångar",
+   "Stopp i tågtrafiken"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Østerport",
+  "first_seen": "2026-11-28T21:13:14",
+  "is_realtime": true,
+  "kind": "arr",
+  "last_seen": "2026-11-28T21:13:14",
+  "max_delay_s": 0,
+  "realtime": "2026-11-28T22:13:00",
+  "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
+  "scheduled": "2026-11-28T22:13:00",
+  "start_date": "2026-11-28",
+  "station": "Kastrup",
+  "train_no": 1143,
+  "trip_id": "121120000398364996"
+ },
  "2026-11-28|121120000398365449|Kastrup|arr": {
   "agency": "110",
   "alerts": [],
@@ -1426011,14 +1426158,16 @@
  },
  "2026-11-28|121120000399934387|Kastrup|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
   "delay_s": 0,
   "direction": "Göteborg C",
   "first_seen": "2026-11-28T20:53:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
+  "last_seen": "2026-11-28T21:13:14",
   "max_delay_s": 0,
   "realtime": "2026-11-28T21:44:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -1426030,14 +1426179,16 @@
  },
  "2026-11-28|121120000399934387|København H|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
   "delay_s": 0,
   "direction": "Göteborg C",
   "first_seen": "2026-11-28T20:33:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
+  "last_seen": "2026-11-28T21:13:14",
   "max_delay_s": 0,
   "realtime": "2026-11-28T21:26:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -1426049,14 +1426200,16 @@
  },
  "2026-11-28|121120000399934387|Ørestad|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
   "delay_s": 0,
   "direction": "Göteborg C",
   "first_seen": "2026-11-28T20:53:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-11-28T20:53:13",
+  "last_seen": "2026-11-28T21:13:14",
   "max_delay_s": 0,
   "realtime": "2026-11-28T21:37:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
