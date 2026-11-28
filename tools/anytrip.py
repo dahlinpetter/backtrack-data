@@ -201,15 +201,22 @@ def write_recent_extra(today, days=30):
         for t in h.get("trains", []):
             if any(x[0] in idx for x in t["s"]):
                 cnt[t["d"]] = cnt.get(t["d"], 0) + 1
-        have = {d for d, n in cnt.items() if n >= 40}  # history has the line for that day
+        have = {d for d, n in cnt.items() if n >= 20}  # history has the line for that day (weekends run fewer trains)
+    # fallback: the nightly Malmö C ⇄ Älmhult file (data/trv, since 5 Nov) for days neither source has the line
+    trv_f = OUT.parent / "trv" / "malmo-almhult.json"
+    trv = json.loads(trv_f.read_text()) if trv_f.exists() else {"days": {}}
+    trv_sig = {"Mc": STOPS.index("Malmö C"), "Äh": STOPS.index("Älmhult")}
     out = []
     for k in range(days, -1, -1):
         d = (today - timedelta(days=k)).isoformat()
-        f = OUT / f"{d}.json"
-        if d in have or not f.exists():
+        if d in have:
             continue
-        out += [{k: v for k, v in t.items() if k != "o"} for t in json.loads(f.read_text())["trains"]
-                if any(x[0] in LINE for x in t["s"]) and regional(t.get("o"))]
+        f = OUT / f"{d}.json"
+        got = [t for t in json.loads(f.read_text())["trains"] if any(x[0] in LINE for x in t["s"]) and regional(t.get("o"))] if f.exists() else []
+        if not got and d in trv["days"]:
+            rows = [r for v in trv["days"][d].values() for r in v]
+            got = [t for t in build(trv_sig, date.fromisoformat(d), rows) if regional(t.get("o"))]
+        out += [{k: v for k, v in t.items() if k != "o"} for t in got]
     doc = {"example": False, "updated": datetime.now(TZ).strftime("%Y-%m-%dT%H:%M"), "stops": STOPS, "trains": out}
     (OUT.parent / "recent_extra.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")))
     print("recent_extra.json:", len(out), "trains", flush=True)
