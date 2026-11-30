@@ -3,22 +3,31 @@
     TRAFIKVERKET_KEY=... python tools/trv_route.py "Göteborg C" "Trollhättan C" 2026-09-07 2026-11-06 data/trollhattan_trv.json
 Writes every advertised train (both directions) with planned/actual times at both stations.
 """
-import json, os, sys, urllib.request, urllib.error
+import http.client, json, os, sys, time, urllib.request, urllib.error
 from datetime import date, timedelta
 
 URL = "https://api.trafikinfo.trafikverket.se/v2/data.json"
 KEY = os.environ.get("TRAFIKVERKET_KEY", "").strip()
 
 
-def ask(query):
+def ask(query, tries=4):
+    """One query; a dropped connection, timeout or 5xx is retried (Trafikverket closed the connection on 30 Nov and the run failed)."""
     body = f'<REQUEST><LOGIN authenticationkey="{KEY}"/>{query}</REQUEST>'.encode("utf-8")
-    req = urllib.request.Request(URL, data=body, headers={"Content-Type": "text/xml"})
-    try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            res = json.loads(r.read())["RESPONSE"]["RESULT"][0]
-    except urllib.error.HTTPError as e:
-        msg = e.read().decode("utf-8", "replace").replace(KEY, "***")
-        raise RuntimeError(f"HTTP {e.code}: {msg[:600]}")
+    for i in range(tries):
+        req = urllib.request.Request(URL, data=body, headers={"Content-Type": "text/xml"})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                res = json.loads(r.read())["RESPONSE"]["RESULT"][0]
+            break
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode("utf-8", "replace").replace(KEY, "***")
+            if e.code < 500 or i == tries - 1:
+                raise RuntimeError(f"HTTP {e.code}: {msg[:600]}")
+        except (urllib.error.URLError, http.client.HTTPException, ConnectionError, TimeoutError):
+            if i == tries - 1:
+                raise
+        print(f"::warning::Trafikverket didn't answer (try {i + 1}), trying again", file=sys.stderr)
+        time.sleep(10 * (i + 1))
     if "ERROR" in res:
         raise RuntimeError(res["ERROR"])
     return res
