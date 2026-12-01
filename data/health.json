@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T23:07",
- "history_updated": "2026-12-01T13:06",
- "live_updated": "2026-12-01T22:53",
+ "updated": "2026-12-01T23:27",
+ "history_updated": "2026-12-01T23:16",
+ "live_updated": "2026-12-01T23:13",
  "ok": false,
  "problems": [
   "2026-11-15: the archive is missing 22 of 430 trains Trafikverket saw (e.g. 1001, 1100, 1114, 1116, 1243)",
@@ -272,17 +272,13 @@
   {
    "d": "2026-11-20",
    "trafikverket": 489,
-   "archive": 506,
+   "archive": 510,
    "only_trafikverket": [
     "1001",
     "11389",
-    "11900",
-    "1406",
     "1422",
     "1482",
-    "1502",
     "1518",
-    "1554",
     "1570",
     "21378"
    ],
@@ -733,7 +729,7 @@
   },
   {
    "d": "2026-11-20",
-   "hist": 601,
+   "hist": 613,
    "live": 536,
    "any": 553,
    "state": "ok"
