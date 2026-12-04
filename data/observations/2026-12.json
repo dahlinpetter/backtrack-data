@@ -178876,6 +178876,48 @@
   "train_no": 11366,
   "trip_id": "121120000383775255"
  },
+ "2026-12-03|121120000387508231|København H|arr": {
+  "agency": "110",
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Lund C",
+  "first_seen": "2026-12-04T02:53:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T02:53:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T03:36:00",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-12-04T03:36:00",
+  "start_date": "2026-12-03",
+  "station": "København H",
+  "train_no": 1188,
+  "trip_id": "121120000387508231"
+ },
+ "2026-12-03|121120000387508231|Ørestad|arr": {
+  "agency": "110",
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Lund C",
+  "first_seen": "2026-12-04T02:53:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T02:53:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T03:47:00",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-12-04T03:47:00",
+  "start_date": "2026-12-03",
+  "station": "Ørestad",
+  "train_no": 1188,
+  "trip_id": "121120000387508231"
+ },
  "2026-12-03|121120000387508265|Kastrup|arr": {
   "agency": "110",
   "alerts": [],
@@ -183312,16 +183354,18 @@
  },
  "2026-12-03|121120000388330585|Kastrup|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
-  "delay_s": -25,
+  "delay_s": 60,
   "direction": "Lund C",
   "first_seen": "2026-12-04T01:53:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T02:33:19",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T02:52:35",
+  "last_seen": "2026-12-04T02:53:15",
+  "max_delay_s": 60,
+  "realtime": "2026-12-04T02:54:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T02:53:00",
   "start_date": "2026-12-03",
@@ -188918,17 +188962,18 @@
  "2026-12-03|121120000397083086|Kastrup|arr": {
   "agency": "110",
   "alerts": [
-   "Inställd - Övriga avgångar"
+   "Inställd - Övriga avgångar",
+   "Stopp i tågtrafiken"
   ],
   "canceled": false,
-  "delay_s": 210,
+  "delay_s": 881,
   "direction": "Østerport",
   "first_seen": "2026-12-04T02:13:22",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T02:33:19",
-  "max_delay_s": 210,
-  "realtime": "2026-12-04T02:58:30",
+  "last_seen": "2026-12-04T02:53:15",
+  "max_delay_s": 881,
+  "realtime": "2026-12-04T03:09:41",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T02:55:00",
   "start_date": "2026-12-03",
@@ -188938,16 +188983,18 @@
  },
  "2026-12-03|121120000397083086|København H|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
-  "delay_s": 256,
+  "delay_s": 927,
   "direction": "Østerport",
   "first_seen": "2026-12-04T02:13:22",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T02:33:19",
-  "max_delay_s": 256,
-  "realtime": "2026-12-04T03:14:16",
+  "last_seen": "2026-12-04T02:53:15",
+  "max_delay_s": 927,
+  "realtime": "2026-12-04T03:25:27",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T03:10:00",
   "start_date": "2026-12-03",
@@ -188958,17 +189005,18 @@
  "2026-12-03|121120000397083086|Ørestad|arr": {
   "agency": "110",
   "alerts": [
-   "Inställd - Övriga avgångar"
+   "Inställd - Övriga avgångar",
+   "Stopp i tågtrafiken"
   ],
   "canceled": false,
-  "delay_s": 224,
+  "delay_s": 895,
   "direction": "Østerport",
   "first_seen": "2026-12-04T02:13:22",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T02:33:19",
-  "max_delay_s": 224,
-  "realtime": "2026-12-04T03:05:44",
+  "last_seen": "2026-12-04T02:53:15",
+  "max_delay_s": 895,
+  "realtime": "2026-12-04T03:16:55",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T03:02:00",
   "start_date": "2026-12-03",
