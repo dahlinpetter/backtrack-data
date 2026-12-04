@@ -256834,17 +256834,17 @@
  "2026-12-04|121120000383771151|Hyllie|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": -77,
+  "delay_s": 227,
   "direction": "Helsingborg C",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 70,
-  "realtime": "2026-12-04T11:25:43",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 227,
+  "realtime": "2026-12-04T11:30:47",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T11:27:00",
   "start_date": "2026-12-04",
@@ -256855,7 +256855,7 @@
  "2026-12-04|121120000383771151|Hyllie|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -256863,7 +256863,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:33:00",
   "route": "Ø Helsingborg - Malmö - København",
@@ -256956,17 +256956,17 @@
  "2026-12-04|121120000383771151|Lund C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": -326,
+  "delay_s": -51,
   "direction": "Helsingborg C",
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
-  "realtime": "2026-12-04T11:46:34",
+  "realtime": "2026-12-04T11:51:09",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T11:52:00",
   "start_date": "2026-12-04",
@@ -256977,7 +256977,7 @@
  "2026-12-04|121120000383771151|Lund C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -256985,7 +256985,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:54:00",
   "route": "Ø Helsingborg - Malmö - København",
@@ -256998,17 +256998,17 @@
  "2026-12-04|121120000383771151|Malmö C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": -200,
+  "delay_s": -160,
   "direction": "Helsingborg C",
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
-  "realtime": "2026-12-04T11:36:40",
+  "realtime": "2026-12-04T11:37:20",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T11:40:00",
   "start_date": "2026-12-04",
@@ -257019,7 +257019,7 @@
  "2026-12-04|121120000383771151|Malmö C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -257027,7 +257027,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:42:00",
   "route": "Ø Helsingborg - Malmö - København",
@@ -257040,17 +257040,17 @@
  "2026-12-04|121120000383771151|Triangeln|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": -116,
+  "delay_s": -51,
   "direction": "Helsingborg C",
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
-  "realtime": "2026-12-04T11:34:04",
+  "realtime": "2026-12-04T11:35:09",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T11:36:00",
   "start_date": "2026-12-04",
@@ -257061,7 +257061,7 @@
  "2026-12-04|121120000383771151|Triangeln|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -257069,7 +257069,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 44,
   "realtime": "2026-12-04T11:36:00",
   "route": "Ø Helsingborg - Malmö - København",
@@ -257120,7 +257120,7 @@
  "2026-12-04|121120000383771174|Kastrup|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -257128,7 +257128,7 @@
   "first_seen": "2026-12-04T11:13:15",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:13:00",
   "route": "Ø Helsingborg - Malmö - København",
@@ -257138,10 +257138,31 @@
   "train_no": 1062,
   "trip_id": "121120000383771174"
  },
+ "2026-12-04|121120000383771174|Kastrup|dep": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Helsingborg C",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:15:00",
+  "route": "Ø Helsingborg - Malmö - København",
+  "scheduled": "2026-12-04T12:15:00",
+  "start_date": "2026-12-04",
+  "station": "Kastrup",
+  "train_no": 1062,
+  "trip_id": "121120000383771174"
+ },
  "2026-12-04|121120000383771174|København H|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -257149,7 +257170,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:56:00",
   "route": "Ø Helsingborg - Malmö - København",
@@ -257162,7 +257183,7 @@
  "2026-12-04|121120000383771174|København H|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -257170,7 +257191,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:59:00",
   "route": "Ø Helsingborg - Malmö - København",
@@ -257183,7 +257204,7 @@
  "2026-12-04|121120000383771174|Ørestad|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -257191,7 +257212,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:06:00",
   "route": "Ø Helsingborg - Malmö - København",
@@ -257204,7 +257225,7 @@
  "2026-12-04|121120000383771174|Ørestad|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -257212,7 +257233,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:07:00",
   "route": "Ø Helsingborg - Malmö - København",
@@ -259323,17 +259344,17 @@
  "2026-12-04|121120000387508676|Hyllie|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 485,
+  "delay_s": 1185,
   "direction": "Karlskrona",
   "first_seen": "2026-12-04T10:20:19",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 485,
-  "realtime": "2026-12-04T11:20:05",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 1185,
+  "realtime": "2026-12-04T11:31:45",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:12:00",
   "start_date": "2026-12-04",
@@ -259344,17 +259365,17 @@
  "2026-12-04|121120000387508676|Hyllie|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 125,
+  "delay_s": 825,
   "direction": "Karlskrona",
   "first_seen": "2026-12-04T10:20:19",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 125,
-  "realtime": "2026-12-04T11:20:05",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 825,
+  "realtime": "2026-12-04T11:31:45",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:18:00",
   "start_date": "2026-12-04",
@@ -259441,17 +259462,17 @@
  "2026-12-04|121120000387508676|Lund C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": -50,
+  "delay_s": 650,
   "direction": "Karlskrona",
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 132,
-  "realtime": "2026-12-04T11:38:10",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 650,
+  "realtime": "2026-12-04T11:49:50",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:39:00",
   "start_date": "2026-12-04",
@@ -259462,17 +259483,17 @@
  "2026-12-04|121120000387508676|Lund C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 643,
   "direction": "Karlskrona",
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 12,
-  "realtime": "2026-12-04T11:41:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 643,
+  "realtime": "2026-12-04T11:51:43",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:41:00",
   "start_date": "2026-12-04",
@@ -259483,17 +259504,17 @@
  "2026-12-04|121120000387508676|Malmö C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": -2,
+  "delay_s": 698,
   "direction": "Karlskrona",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:24:58",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 698,
+  "realtime": "2026-12-04T11:36:38",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:25:00",
   "start_date": "2026-12-04",
@@ -259504,17 +259525,17 @@
  "2026-12-04|121120000387508676|Malmö C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 63,
+  "delay_s": 763,
   "direction": "Karlskrona",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 63,
-  "realtime": "2026-12-04T11:28:03",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 763,
+  "realtime": "2026-12-04T11:39:43",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:27:00",
   "start_date": "2026-12-04",
@@ -259525,17 +259546,17 @@
  "2026-12-04|121120000387508676|Triangeln|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 30,
+  "delay_s": 730,
   "direction": "Karlskrona",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 30,
-  "realtime": "2026-12-04T11:21:30",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 730,
+  "realtime": "2026-12-04T11:33:10",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:21:00",
   "start_date": "2026-12-04",
@@ -259546,17 +259567,17 @@
  "2026-12-04|121120000387508676|Triangeln|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 159,
+  "delay_s": 859,
   "direction": "Karlskrona",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 159,
-  "realtime": "2026-12-04T11:23:39",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 859,
+  "realtime": "2026-12-04T11:35:19",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:21:00",
   "start_date": "2026-12-04",
@@ -259602,10 +259623,52 @@
   "train_no": 1052,
   "trip_id": "121120000387508676"
  },
+ "2026-12-04|121120000387508707|Hyllie|arr": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Karlskrona",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:12:00",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-12-04T12:12:00",
+  "start_date": "2026-12-04",
+  "station": "Hyllie",
+  "train_no": 1060,
+  "trip_id": "121120000387508707"
+ },
+ "2026-12-04|121120000387508707|Hyllie|dep": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Karlskrona",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:18:00",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-12-04T12:18:00",
+  "start_date": "2026-12-04",
+  "station": "Hyllie",
+  "train_no": 1060,
+  "trip_id": "121120000387508707"
+ },
  "2026-12-04|121120000387508707|Kastrup|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -259613,7 +259676,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:58:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
@@ -259626,7 +259689,7 @@
  "2026-12-04|121120000387508707|Kastrup|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -259634,7 +259697,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:00:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
@@ -259647,7 +259710,7 @@
  "2026-12-04|121120000387508707|København H|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -259655,7 +259718,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:41:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
@@ -259668,7 +259731,7 @@
  "2026-12-04|121120000387508707|København H|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -259676,7 +259739,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:44:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
@@ -259689,7 +259752,7 @@
  "2026-12-04|121120000387508707|Ørestad|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -259697,7 +259760,7 @@
   "first_seen": "2026-12-04T10:53:21",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:51:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
@@ -259710,7 +259773,7 @@
  "2026-12-04|121120000387508707|Ørestad|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -259718,7 +259781,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:52:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
@@ -261309,17 +261372,17 @@
  "2026-12-04|121120000391908570|Hyllie|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 513,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T10:50:13",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:42:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 513,
+  "realtime": "2026-12-04T11:50:33",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T11:42:00",
   "start_date": "2026-12-04",
@@ -261330,17 +261393,17 @@
  "2026-12-04|121120000391908570|Hyllie|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 330,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T10:50:13",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:48:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 330,
+  "realtime": "2026-12-04T11:53:30",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T11:48:00",
   "start_date": "2026-12-04",
@@ -261351,17 +261414,17 @@
  "2026-12-04|121120000391908570|Kastrup|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 563,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T10:30:14",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:28:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 563,
+  "realtime": "2026-12-04T11:37:23",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T11:28:00",
   "start_date": "2026-12-04",
@@ -261372,17 +261435,17 @@
  "2026-12-04|121120000391908570|Kastrup|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 443,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T10:30:14",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:30:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 443,
+  "realtime": "2026-12-04T11:37:23",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T11:30:00",
   "start_date": "2026-12-04",
@@ -261393,17 +261456,17 @@
  "2026-12-04|121120000391908570|København H|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 762,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T10:13:15",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:11:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 762,
+  "realtime": "2026-12-04T11:23:42",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T11:11:00",
   "start_date": "2026-12-04",
@@ -261414,17 +261477,17 @@
  "2026-12-04|121120000391908570|København H|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 781,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T10:20:19",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:14:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 781,
+  "realtime": "2026-12-04T11:27:01",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T11:14:00",
   "start_date": "2026-12-04",
@@ -261435,19 +261498,40 @@
  "2026-12-04|121120000391908570|Lund C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 246,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T11:10:16",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T12:09:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 246,
+  "realtime": "2026-12-04T12:13:06",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T12:09:00",
+  "start_date": "2026-12-04",
+  "station": "Lund C",
+  "train_no": 1056,
+  "trip_id": "121120000391908570"
+ },
+ "2026-12-04|121120000391908570|Lund C|dep": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": 126,
+  "direction": "Kalmar C",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": true,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 126,
+  "realtime": "2026-12-04T12:13:06",
+  "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
+  "scheduled": "2026-12-04T12:11:00",
   "start_date": "2026-12-04",
   "station": "Lund C",
   "train_no": 1056,
@@ -261456,17 +261540,17 @@
  "2026-12-04|121120000391908570|Malmö C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 224,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T11:00:14",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:55:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 224,
+  "realtime": "2026-12-04T11:58:44",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T11:55:00",
   "start_date": "2026-12-04",
@@ -261477,17 +261561,17 @@
  "2026-12-04|121120000391908570|Malmö C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 312,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T11:00:14",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:57:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 312,
+  "realtime": "2026-12-04T12:02:12",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T11:57:00",
   "start_date": "2026-12-04",
@@ -261498,17 +261582,17 @@
  "2026-12-04|121120000391908570|Triangeln|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 279,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T11:00:14",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:51:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 279,
+  "realtime": "2026-12-04T11:55:39",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T11:51:00",
   "start_date": "2026-12-04",
@@ -261519,17 +261603,17 @@
  "2026-12-04|121120000391908570|Triangeln|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 377,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T11:00:14",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:51:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 377,
+  "realtime": "2026-12-04T11:57:17",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T11:51:00",
   "start_date": "2026-12-04",
@@ -261540,17 +261624,17 @@
  "2026-12-04|121120000391908570|Ørestad|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 687,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T10:30:14",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:21:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 687,
+  "realtime": "2026-12-04T11:32:27",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T11:21:00",
   "start_date": "2026-12-04",
@@ -261561,17 +261645,17 @@
  "2026-12-04|121120000391908570|Ørestad|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 0,
+  "delay_s": 718,
   "direction": "Kalmar C",
   "first_seen": "2026-12-04T10:30:14",
-  "is_realtime": false,
+  "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 0,
-  "realtime": "2026-12-04T11:22:00",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 718,
+  "realtime": "2026-12-04T11:33:58",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T11:22:00",
   "start_date": "2026-12-04",
@@ -261582,7 +261666,7 @@
  "2026-12-04|121120000391908601|København H|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -261590,11 +261674,32 @@
   "first_seen": "2026-12-04T11:13:15",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:11:00",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
   "scheduled": "2026-12-04T12:11:00",
+  "start_date": "2026-12-04",
+  "station": "København H",
+  "train_no": 1064,
+  "trip_id": "121120000391908601"
+ },
+ "2026-12-04|121120000391908601|København H|dep": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Kalmar C",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:14:00",
+  "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
+  "scheduled": "2026-12-04T12:14:00",
   "start_date": "2026-12-04",
   "station": "København H",
   "train_no": 1064,
@@ -263300,17 +263405,17 @@
  "2026-12-04|121120000397083341|Hyllie|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 552,
+  "delay_s": 147,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 865,
-  "realtime": "2026-12-04T11:51:12",
+  "realtime": "2026-12-04T11:44:27",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:42:00",
   "start_date": "2026-12-04",
@@ -263321,17 +263426,17 @@
  "2026-12-04|121120000397083341|Hyllie|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 558,
+  "delay_s": 159,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 919,
-  "realtime": "2026-12-04T11:53:18",
+  "realtime": "2026-12-04T11:46:39",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:44:00",
   "start_date": "2026-12-04",
@@ -263342,17 +263447,17 @@
  "2026-12-04|121120000397083341|Kastrup|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 296,
+  "delay_s": -125,
   "direction": "Østerport",
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 296,
-  "realtime": "2026-12-04T12:02:56",
+  "realtime": "2026-12-04T11:55:55",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:58:00",
   "start_date": "2026-12-04",
@@ -263363,17 +263468,17 @@
  "2026-12-04|121120000397083341|Kastrup|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 405,
+  "delay_s": 0,
   "direction": "Østerport",
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 405,
-  "realtime": "2026-12-04T12:06:45",
+  "realtime": "2026-12-04T12:00:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T12:00:00",
   "start_date": "2026-12-04",
@@ -263384,19 +263489,40 @@
  "2026-12-04|121120000397083341|København H|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 140,
+  "delay_s": -303,
   "direction": "Østerport",
   "first_seen": "2026-12-04T11:13:15",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 140,
-  "realtime": "2026-12-04T12:15:20",
+  "realtime": "2026-12-04T12:07:57",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T12:13:00",
+  "start_date": "2026-12-04",
+  "station": "København H",
+  "train_no": 1061,
+  "trip_id": "121120000397083341"
+ },
+ "2026-12-04|121120000397083341|København H|dep": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Østerport",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": true,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:19:00",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-12-04T12:19:00",
   "start_date": "2026-12-04",
   "station": "København H",
   "train_no": 1061,
@@ -263405,17 +263531,17 @@
  "2026-12-04|121120000397083341|Lund C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 586,
+  "delay_s": 409,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:20:19",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 944,
-  "realtime": "2026-12-04T11:28:46",
+  "realtime": "2026-12-04T11:25:49",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:19:00",
   "start_date": "2026-12-04",
@@ -263426,17 +263552,17 @@
  "2026-12-04|121120000397083341|Lund C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 593,
+  "delay_s": 289,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 950,
-  "realtime": "2026-12-04T11:30:53",
+  "realtime": "2026-12-04T11:25:49",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:21:00",
   "start_date": "2026-12-04",
@@ -263447,17 +263573,17 @@
  "2026-12-04|121120000397083341|Malmö C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 512,
+  "delay_s": 153,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 849,
-  "realtime": "2026-12-04T11:41:32",
+  "realtime": "2026-12-04T11:35:33",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:33:00",
   "start_date": "2026-12-04",
@@ -263468,17 +263594,17 @@
  "2026-12-04|121120000397083341|Malmö C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 588,
+  "delay_s": 211,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 916,
-  "realtime": "2026-12-04T11:44:48",
+  "realtime": "2026-12-04T11:38:31",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:35:00",
   "start_date": "2026-12-04",
@@ -263489,17 +263615,17 @@
  "2026-12-04|121120000397083341|Triangeln|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 518,
+  "delay_s": 134,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 863,
-  "realtime": "2026-12-04T11:46:38",
+  "realtime": "2026-12-04T11:40:14",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:38:00",
   "start_date": "2026-12-04",
@@ -263510,17 +263636,17 @@
  "2026-12-04|121120000397083341|Triangeln|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 623,
+  "delay_s": 244,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 968,
-  "realtime": "2026-12-04T11:48:23",
+  "realtime": "2026-12-04T11:42:04",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T11:38:00",
   "start_date": "2026-12-04",
@@ -263531,17 +263657,17 @@
  "2026-12-04|121120000397083341|Ørestad|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 281,
+  "delay_s": -95,
   "direction": "Østerport",
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 281,
-  "realtime": "2026-12-04T12:09:41",
+  "realtime": "2026-12-04T12:03:25",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T12:05:00",
   "start_date": "2026-12-04",
@@ -263552,23 +263678,44 @@
  "2026-12-04|121120000397083341|Ørestad|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 372,
+  "delay_s": 0,
   "direction": "Østerport",
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 372,
-  "realtime": "2026-12-04T12:12:12",
+  "realtime": "2026-12-04T12:06:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
   "scheduled": "2026-12-04T12:06:00",
   "start_date": "2026-12-04",
   "station": "Ørestad",
   "train_no": 1061,
   "trip_id": "121120000397083341"
+ },
+ "2026-12-04|121120000397083372|Lund C|arr": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": -155,
+  "direction": "Østerport",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": true,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:16:25",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-12-04T12:19:00",
+  "start_date": "2026-12-04",
+  "station": "Lund C",
+  "train_no": 1069,
+  "trip_id": "121120000397083372"
  },
  "2026-12-04|121120000397083653|Hyllie|arr": {
   "agency": "110",
@@ -264916,7 +265063,7 @@
  "2026-12-04|121120000397084007|Kastrup|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": -83,
@@ -264924,7 +265071,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 137,
   "realtime": "2026-12-04T11:26:37",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
@@ -264937,7 +265084,7 @@
  "2026-12-04|121120000397084007|Kastrup|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -264945,7 +265092,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 263,
   "realtime": "2026-12-04T11:30:00",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
@@ -264958,7 +265105,7 @@
  "2026-12-04|121120000397084007|København H|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": -245,
@@ -264966,7 +265113,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:39:55",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
@@ -264979,7 +265126,7 @@
  "2026-12-04|121120000397084007|København H|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -264987,7 +265134,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:49:00",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
@@ -265118,7 +265265,7 @@
  "2026-12-04|121120000397084007|Ørestad|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": -70,
@@ -265126,7 +265273,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:33:50",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
@@ -265139,7 +265286,7 @@
  "2026-12-04|121120000397084007|Ørestad|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -265147,7 +265294,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:36:00",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
@@ -265157,10 +265304,52 @@
   "train_no": 1057,
   "trip_id": "121120000397084007"
  },
+ "2026-12-04|121120000397084038|Hyllie|arr": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": 250,
+  "direction": "Østerport",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": true,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 250,
+  "realtime": "2026-12-04T12:16:10",
+  "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
+  "scheduled": "2026-12-04T12:12:00",
+  "start_date": "2026-12-04",
+  "station": "Hyllie",
+  "train_no": 1065,
+  "trip_id": "121120000397084038"
+ },
+ "2026-12-04|121120000397084038|Hyllie|dep": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": 266,
+  "direction": "Østerport",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": true,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 266,
+  "realtime": "2026-12-04T12:18:26",
+  "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
+  "scheduled": "2026-12-04T12:14:00",
+  "start_date": "2026-12-04",
+  "station": "Hyllie",
+  "train_no": 1065,
+  "trip_id": "121120000397084038"
+ },
  "2026-12-04|121120000397084038|Lund C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 311,
@@ -265168,7 +265357,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 311,
   "realtime": "2026-12-04T11:54:11",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
@@ -265181,7 +265370,7 @@
  "2026-12-04|121120000397084038|Lund C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 324,
@@ -265189,7 +265378,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 324,
   "realtime": "2026-12-04T11:56:24",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
@@ -265202,7 +265391,7 @@
  "2026-12-04|121120000397084038|Malmö C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 237,
@@ -265210,7 +265399,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 237,
   "realtime": "2026-12-04T12:06:57",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
@@ -265223,7 +265412,7 @@
  "2026-12-04|121120000397084038|Malmö C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 304,
@@ -265231,7 +265420,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 304,
   "realtime": "2026-12-04T12:10:04",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
@@ -265244,7 +265433,7 @@
  "2026-12-04|121120000397084038|Triangeln|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 237,
@@ -265252,7 +265441,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 237,
   "realtime": "2026-12-04T12:11:57",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
@@ -265265,7 +265454,7 @@
  "2026-12-04|121120000397084038|Triangeln|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 339,
@@ -265273,7 +265462,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 339,
   "realtime": "2026-12-04T12:13:39",
   "route": "Ø Kalmar - Växjö - Hässleholm - Malmö - København",
@@ -266894,17 +267083,17 @@
  "2026-12-04|121120000397529834|Hyllie|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 814,
+  "delay_s": 201,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 814,
-  "realtime": "2026-12-04T11:40:34",
+  "realtime": "2026-12-04T11:30:21",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T11:27:00",
   "start_date": "2026-12-04",
@@ -266915,17 +267104,17 @@
  "2026-12-04|121120000397529834|Hyllie|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 825,
+  "delay_s": 207,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 825,
-  "realtime": "2026-12-04T11:42:45",
+  "realtime": "2026-12-04T11:32:27",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T11:29:00",
   "start_date": "2026-12-04",
@@ -266936,17 +267125,17 @@
  "2026-12-04|121120000397529834|Kastrup|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": -83,
+  "delay_s": -159,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 462,
-  "realtime": "2026-12-04T11:41:37",
+  "realtime": "2026-12-04T11:40:21",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T11:43:00",
   "start_date": "2026-12-04",
@@ -266957,17 +267146,17 @@
  "2026-12-04|121120000397529834|Kastrup|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 610,
+  "delay_s": 0,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 610,
-  "realtime": "2026-12-04T11:55:10",
+  "realtime": "2026-12-04T11:45:00",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T11:45:00",
   "start_date": "2026-12-04",
@@ -266978,7 +267167,7 @@
  "2026-12-04|121120000397529834|København H|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": -185,
@@ -266986,7 +267175,7 @@
   "first_seen": "2026-12-04T10:53:21",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 430,
   "realtime": "2026-12-04T11:54:55",
   "route": "Ø Helsingborg - Malmö - København",
@@ -266999,17 +267188,17 @@
  "2026-12-04|121120000397529834|København H|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 374,
+  "delay_s": 0,
   "direction": "Østerport",
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 374,
-  "realtime": "2026-12-04T12:10:14",
+  "realtime": "2026-12-04T12:04:00",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T12:04:00",
   "start_date": "2026-12-04",
@@ -267081,17 +267270,17 @@
  "2026-12-04|121120000397529834|Malmö C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 895,
+  "delay_s": 287,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:20:19",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 895,
-  "realtime": "2026-12-04T11:34:55",
+  "realtime": "2026-12-04T11:24:47",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T11:20:00",
   "start_date": "2026-12-04",
@@ -267102,17 +267291,17 @@
  "2026-12-04|121120000397529834|Triangeln|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 808,
+  "delay_s": 172,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 808,
-  "realtime": "2026-12-04T11:36:28",
+  "realtime": "2026-12-04T11:25:52",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T11:23:00",
   "start_date": "2026-12-04",
@@ -267123,17 +267312,17 @@
  "2026-12-04|121120000397529834|Triangeln|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 923,
+  "delay_s": 283,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 923,
-  "realtime": "2026-12-04T11:38:23",
+  "realtime": "2026-12-04T11:27:43",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T11:23:00",
   "start_date": "2026-12-04",
@@ -267144,7 +267333,7 @@
  "2026-12-04|121120000397529834|Ørestad|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": -70,
@@ -267152,7 +267341,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 557,
   "realtime": "2026-12-04T11:48:50",
   "route": "Ø Helsingborg - Malmö - København",
@@ -267165,17 +267354,17 @@
  "2026-12-04|121120000397529834|Ørestad|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 649,
+  "delay_s": 0,
   "direction": "Østerport",
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 649,
-  "realtime": "2026-12-04T12:01:49",
+  "realtime": "2026-12-04T11:51:00",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T11:51:00",
   "start_date": "2026-12-04",
@@ -267186,7 +267375,7 @@
  "2026-12-04|121120000397529855|Lund C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -267194,7 +267383,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:06:00",
   "route": "Ø Helsingborg - Malmö - København",
@@ -267207,7 +267396,7 @@
  "2026-12-04|121120000397529855|Lund C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -267215,13 +267404,55 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:08:00",
   "route": "Ø Helsingborg - Malmö - København",
   "scheduled": "2026-12-04T12:08:00",
   "start_date": "2026-12-04",
   "station": "Lund C",
+  "train_no": 1067,
+  "trip_id": "121120000397529855"
+ },
+ "2026-12-04|121120000397529855|Malmö C|arr": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Østerport",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:18:00",
+  "route": "Ø Helsingborg - Malmö - København",
+  "scheduled": "2026-12-04T12:18:00",
+  "start_date": "2026-12-04",
+  "station": "Malmö C",
+  "train_no": 1067,
+  "trip_id": "121120000397529855"
+ },
+ "2026-12-04|121120000397529855|Malmö C|dep": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Østerport",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:20:00",
+  "route": "Ø Helsingborg - Malmö - København",
+  "scheduled": "2026-12-04T12:20:00",
+  "start_date": "2026-12-04",
+  "station": "Malmö C",
   "train_no": 1067,
   "trip_id": "121120000397529855"
  },
@@ -269681,8 +269912,7 @@
  "2026-12-04|121120000398268284|Hyllie|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken",
-   "Invänta tid"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 1455,
@@ -269690,7 +269920,7 @@
   "first_seen": "2026-12-04T10:00:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 1455,
   "realtime": "2026-12-04T11:21:15",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -269703,8 +269933,7 @@
  "2026-12-04|121120000398268284|Hyllie|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken",
-   "Invänta tid"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 1095,
@@ -269712,7 +269941,7 @@
   "first_seen": "2026-12-04T10:10:15",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 1095,
   "realtime": "2026-12-04T11:21:15",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -269801,7 +270030,9 @@
  "2026-12-04|121120000398268284|Lund C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Invänta tid",
+   "Invänta tid",
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 1000,
@@ -269809,7 +270040,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 1000,
   "realtime": "2026-12-04T11:38:40",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -269822,7 +270053,9 @@
  "2026-12-04|121120000398268284|Lund C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Invänta tid",
+   "Invänta tid",
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 1011,
@@ -269830,7 +270063,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 1011,
   "realtime": "2026-12-04T11:40:51",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -269843,8 +270076,9 @@
  "2026-12-04|121120000398268284|Malmö C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken",
-   "Invänta tid"
+   "Invänta tid",
+   "Invänta tid",
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 1003,
@@ -269852,7 +270086,7 @@
   "first_seen": "2026-12-04T10:10:15",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 1003,
   "realtime": "2026-12-04T11:26:43",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -269865,8 +270099,9 @@
  "2026-12-04|121120000398268284|Malmö C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken",
-   "Invänta tid"
+   "Invänta tid",
+   "Invänta tid",
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 1076,
@@ -269874,7 +270109,7 @@
   "first_seen": "2026-12-04T10:20:19",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 1076,
   "realtime": "2026-12-04T11:29:56",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -269887,8 +270122,9 @@
  "2026-12-04|121120000398268284|Triangeln|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken",
-   "Invänta tid"
+   "Invänta tid",
+   "Invänta tid",
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 1000,
@@ -269896,7 +270132,7 @@
   "first_seen": "2026-12-04T10:10:15",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 1000,
   "realtime": "2026-12-04T11:22:40",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -269909,8 +270145,9 @@
  "2026-12-04|121120000398268284|Triangeln|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken",
-   "Invänta tid"
+   "Invänta tid",
+   "Invänta tid",
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 1139,
@@ -269918,7 +270155,7 @@
   "first_seen": "2026-12-04T10:10:15",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 1139,
   "realtime": "2026-12-04T11:24:59",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -269969,7 +270206,7 @@
  "2026-12-04|121120000398268313|Hyllie|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -269977,7 +270214,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:57:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -269990,7 +270227,7 @@
  "2026-12-04|121120000398268313|Hyllie|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -269998,7 +270235,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:03:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -270011,7 +270248,7 @@
  "2026-12-04|121120000398268313|Kastrup|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -270019,7 +270256,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:43:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -270032,7 +270269,7 @@
  "2026-12-04|121120000398268313|Kastrup|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -270040,7 +270277,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:45:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -270053,7 +270290,7 @@
  "2026-12-04|121120000398268313|København H|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -270061,7 +270298,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:26:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -270074,7 +270311,7 @@
  "2026-12-04|121120000398268313|København H|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -270082,7 +270319,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:29:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -270095,7 +270332,7 @@
  "2026-12-04|121120000398268313|Malmö C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -270103,7 +270340,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:10:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -270113,10 +270350,31 @@
   "train_no": 1058,
   "trip_id": "121120000398268313"
  },
+ "2026-12-04|121120000398268313|Malmö C|dep": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Göteborg C",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:12:00",
+  "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
+  "scheduled": "2026-12-04T12:12:00",
+  "start_date": "2026-12-04",
+  "station": "Malmö C",
+  "train_no": 1058,
+  "trip_id": "121120000398268313"
+ },
  "2026-12-04|121120000398268313|Triangeln|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -270124,7 +270382,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:06:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -270137,7 +270395,7 @@
  "2026-12-04|121120000398268313|Triangeln|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -270145,7 +270403,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:06:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -270158,7 +270416,7 @@
  "2026-12-04|121120000398268313|Ørestad|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -270166,7 +270424,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:36:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -270179,7 +270437,7 @@
  "2026-12-04|121120000398268313|Ørestad|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -270187,7 +270445,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:37:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -271705,17 +271963,17 @@
  "2026-12-04|121120000398364822|Kastrup|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 504,
+  "delay_s": 794,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:13:15",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
-  "max_delay_s": 504,
-  "realtime": "2026-12-04T11:21:24",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 794,
+  "realtime": "2026-12-04T11:26:14",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
   "scheduled": "2026-12-04T11:13:00",
   "start_date": "2026-12-04",
@@ -271726,17 +271984,17 @@
  "2026-12-04|121120000398364822|Kastrup|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 485,
+  "delay_s": 942,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:20:19",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 485,
-  "realtime": "2026-12-04T11:23:05",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 942,
+  "realtime": "2026-12-04T11:30:42",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
   "scheduled": "2026-12-04T11:15:00",
   "start_date": "2026-12-04",
@@ -271747,17 +272005,17 @@
  "2026-12-04|121120000398364822|København H|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 458,
+  "delay_s": 748,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
-  "max_delay_s": 458,
-  "realtime": "2026-12-04T11:35:38",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 748,
+  "realtime": "2026-12-04T11:40:28",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
   "scheduled": "2026-12-04T11:28:00",
   "start_date": "2026-12-04",
@@ -271768,17 +272026,17 @@
  "2026-12-04|121120000398364822|København H|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 185,
+  "delay_s": 673,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 185,
-  "realtime": "2026-12-04T11:37:05",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 673,
+  "realtime": "2026-12-04T11:45:13",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
   "scheduled": "2026-12-04T11:34:00",
   "start_date": "2026-12-04",
@@ -271903,17 +272161,17 @@
  "2026-12-04|121120000398364822|Ørestad|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 596,
+  "delay_s": 886,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:20:19",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
-  "max_delay_s": 596,
-  "realtime": "2026-12-04T11:29:56",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 886,
+  "realtime": "2026-12-04T11:34:46",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
   "scheduled": "2026-12-04T11:20:00",
   "start_date": "2026-12-04",
@@ -271924,17 +272182,17 @@
  "2026-12-04|121120000398364822|Ørestad|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
-  "delay_s": 515,
+  "delay_s": 972,
   "direction": "Østerport",
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
-  "max_delay_s": 515,
-  "realtime": "2026-12-04T11:29:35",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 972,
+  "realtime": "2026-12-04T11:37:12",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
   "scheduled": "2026-12-04T11:21:00",
   "start_date": "2026-12-04",
@@ -271945,7 +272203,7 @@
  "2026-12-04|121120000398364851|Hyllie|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": -60,
@@ -271953,7 +272211,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:56:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -271966,7 +272224,7 @@
  "2026-12-04|121120000398364851|Hyllie|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -271974,7 +272232,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:59:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -271987,7 +272245,7 @@
  "2026-12-04|121120000398364851|Kastrup|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": -83,
@@ -271995,7 +272253,7 @@
   "first_seen": "2026-12-04T11:13:15",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:13:15",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:11:37",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -272005,10 +272263,31 @@
   "train_no": 1063,
   "trip_id": "121120000398364851"
  },
+ "2026-12-04|121120000398364851|Kastrup|dep": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Østerport",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": true,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:15:00",
+  "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
+  "scheduled": "2026-12-04T12:15:00",
+  "start_date": "2026-12-04",
+  "station": "Kastrup",
+  "train_no": 1063,
+  "trip_id": "121120000398364851"
+ },
  "2026-12-04|121120000398364851|Lund C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 28,
@@ -272016,7 +272295,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 28,
   "realtime": "2026-12-04T11:36:28",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -272029,7 +272308,7 @@
  "2026-12-04|121120000398364851|Lund C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -272037,7 +272316,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:38:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -272050,7 +272329,7 @@
  "2026-12-04|121120000398364851|Malmö C|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": -49,
@@ -272058,7 +272337,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:47:11",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -272071,7 +272350,7 @@
  "2026-12-04|121120000398364851|Malmö C|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -272079,7 +272358,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:50:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -272092,7 +272371,7 @@
  "2026-12-04|121120000398364851|Triangeln|arr": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": -99,
@@ -272100,7 +272379,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": true,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:51:21",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
@@ -272113,7 +272392,7 @@
  "2026-12-04|121120000398364851|Triangeln|dep": {
   "agency": "110",
   "alerts": [
-   "Stopp i tågtrafiken"
+   "Vi kör igen"
   ],
   "canceled": false,
   "delay_s": 0,
@@ -272121,13 +272400,34 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": true,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:53:00",
   "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
   "scheduled": "2026-12-04T11:53:00",
   "start_date": "2026-12-04",
   "station": "Triangeln",
+  "train_no": 1063,
+  "trip_id": "121120000398364851"
+ },
+ "2026-12-04|121120000398364851|Ørestad|arr": {
+  "agency": "110",
+  "alerts": [
+   "Vi kör igen"
+  ],
+  "canceled": false,
+  "delay_s": -70,
+  "direction": "Østerport",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": true,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:18:50",
+  "route": "Ø Göteborg-Halmstad-Helsingborg-Malmö-Købe",
+  "scheduled": "2026-12-04T12:20:00",
+  "start_date": "2026-12-04",
+  "station": "Ørestad",
   "train_no": 1063,
   "trip_id": "121120000398364851"
  },
@@ -274325,7 +274625,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:45:00",
   "route": "Pågatåg",
@@ -274344,7 +274644,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:46:00",
   "route": "Pågatåg",
@@ -274401,7 +274701,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:36:00",
   "route": "Pågatåg",
@@ -274420,7 +274720,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:38:00",
   "route": "Pågatåg",
@@ -274439,7 +274739,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:41:00",
   "route": "Pågatåg",
@@ -274458,7 +274758,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:41:00",
   "route": "Pågatåg",
@@ -274515,7 +274815,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:41:00",
   "route": "Pågatåg",
@@ -274534,7 +274834,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:47:00",
   "route": "Pågatåg",
@@ -274553,7 +274853,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:22:00",
   "route": "Pågatåg",
@@ -274572,7 +274872,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:24:00",
   "route": "Pågatåg",
@@ -274619,6 +274919,120 @@
   "station": "Triangeln",
   "train_no": 1216,
   "trip_id": "400000000000001330"
+ },
+ "2026-12-04|400000000000001332|Lund C|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Trelleborg",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:12:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:12:00",
+  "start_date": "2026-12-04",
+  "station": "Lund C",
+  "train_no": 1217,
+  "trip_id": "400000000000001332"
+ },
+ "2026-12-04|400000000000001332|Lund C|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Trelleborg",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:19:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:19:00",
+  "start_date": "2026-12-04",
+  "station": "Lund C",
+  "train_no": 1217,
+  "trip_id": "400000000000001332"
+ },
+ "2026-12-04|400000000000001333|Hyllie|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Kristianstads central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:14:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:14:00",
+  "start_date": "2026-12-04",
+  "station": "Hyllie",
+  "train_no": 1218,
+  "trip_id": "400000000000001333"
+ },
+ "2026-12-04|400000000000001333|Hyllie|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Kristianstads central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:15:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:15:00",
+  "start_date": "2026-12-04",
+  "station": "Hyllie",
+  "train_no": 1218,
+  "trip_id": "400000000000001333"
+ },
+ "2026-12-04|400000000000001333|Triangeln|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Kristianstads central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:18:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:18:00",
+  "start_date": "2026-12-04",
+  "station": "Triangeln",
+  "train_no": 1218,
+  "trip_id": "400000000000001333"
+ },
+ "2026-12-04|400000000000001333|Triangeln|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Kristianstads central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:18:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:18:00",
+  "start_date": "2026-12-04",
+  "station": "Triangeln",
+  "train_no": 1218,
+  "trip_id": "400000000000001333"
  },
  "2026-12-04|400000000000001384|Lund C|arr": {
   "agency": "186",
@@ -276605,7 +277019,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:44:00",
   "route": "Pågatåg",
@@ -276624,13 +277038,51 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:45:00",
   "route": "Pågatåg",
   "scheduled": "2026-12-04T11:45:00",
   "start_date": "2026-12-04",
   "station": "Hyllie",
+  "train_no": 1266,
+  "trip_id": "400000000000001423"
+ },
+ "2026-12-04|400000000000001423|Lund C|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Höör",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:11:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:11:00",
+  "start_date": "2026-12-04",
+  "station": "Lund C",
+  "train_no": 1266,
+  "trip_id": "400000000000001423"
+ },
+ "2026-12-04|400000000000001423|Lund C|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Höör",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:13:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:13:00",
+  "start_date": "2026-12-04",
+  "station": "Lund C",
   "train_no": 1266,
   "trip_id": "400000000000001423"
  },
@@ -276643,7 +277095,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:52:00",
   "route": "Pågatåg",
@@ -276662,7 +277114,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:54:00",
   "route": "Pågatåg",
@@ -276681,7 +277133,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:48:00",
   "route": "Pågatåg",
@@ -276700,7 +277152,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:48:00",
   "route": "Pågatåg",
@@ -276862,6 +277314,44 @@
   "train_no": 1267,
   "trip_id": "400000000000001425"
  },
+ "2026-12-04|400000000000001429|Hyllie|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Trelleborg",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:15:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:15:00",
+  "start_date": "2026-12-04",
+  "station": "Hyllie",
+  "train_no": 1269,
+  "trip_id": "400000000000001429"
+ },
+ "2026-12-04|400000000000001429|Hyllie|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Trelleborg",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:16:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:16:00",
+  "start_date": "2026-12-04",
+  "station": "Hyllie",
+  "train_no": 1269,
+  "trip_id": "400000000000001429"
+ },
  "2026-12-04|400000000000001429|Lund C|arr": {
   "agency": "186",
   "alerts": [],
@@ -276871,7 +277361,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:47:00",
   "route": "Pågatåg",
@@ -276890,7 +277380,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:49:00",
   "route": "Pågatåg",
@@ -276909,7 +277399,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:06:00",
   "route": "Pågatåg",
@@ -276928,13 +277418,51 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:08:00",
   "route": "Pågatåg",
   "scheduled": "2026-12-04T12:08:00",
   "start_date": "2026-12-04",
   "station": "Malmö C",
+  "train_no": 1269,
+  "trip_id": "400000000000001429"
+ },
+ "2026-12-04|400000000000001429|Triangeln|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Trelleborg",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:11:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:11:00",
+  "start_date": "2026-12-04",
+  "station": "Triangeln",
+  "train_no": 1269,
+  "trip_id": "400000000000001429"
+ },
+ "2026-12-04|400000000000001429|Triangeln|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Trelleborg",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:11:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:11:00",
+  "start_date": "2026-12-04",
+  "station": "Triangeln",
   "train_no": 1269,
   "trip_id": "400000000000001429"
  },
@@ -279265,7 +279793,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:23:00",
   "route": "Pågatåg",
@@ -279284,7 +279812,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:24:00",
   "route": "Pågatåg",
@@ -279303,11 +279831,11 @@
   "first_seen": "2026-12-04T10:20:19",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
-  "realtime": "2026-12-04T11:14:00",
+  "realtime": "2026-12-04T11:41:00",
   "route": "Pågatåg",
-  "scheduled": "2026-12-04T11:14:00",
+  "scheduled": "2026-12-04T11:41:00",
   "start_date": "2026-12-04",
   "station": "Malmö C",
   "train_no": 1413,
@@ -279484,6 +280012,82 @@
   "train_no": 1414,
   "trip_id": "400000000000001519"
  },
+ "2026-12-04|400000000000001520|Malmö C|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Malmö central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:14:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:14:00",
+  "start_date": "2026-12-04",
+  "station": "Malmö C",
+  "train_no": 1415,
+  "trip_id": "400000000000001520"
+ },
+ "2026-12-04|400000000000001520|Malmö C|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Malmö central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:16:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:16:00",
+  "start_date": "2026-12-04",
+  "station": "Malmö C",
+  "train_no": 1415,
+  "trip_id": "400000000000001520"
+ },
+ "2026-12-04|400000000000001520|Triangeln|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Malmö central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:19:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:19:00",
+  "start_date": "2026-12-04",
+  "station": "Triangeln",
+  "train_no": 1415,
+  "trip_id": "400000000000001520"
+ },
+ "2026-12-04|400000000000001520|Triangeln|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Malmö central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:19:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:19:00",
+  "start_date": "2026-12-04",
+  "station": "Triangeln",
+  "train_no": 1415,
+  "trip_id": "400000000000001520"
+ },
  "2026-12-04|400000000000001521|Hyllie|arr": {
   "agency": "186",
   "alerts": [],
@@ -279493,7 +280097,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:35:00",
   "route": "Pågatåg",
@@ -279512,7 +280116,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:37:00",
   "route": "Pågatåg",
@@ -279531,7 +280135,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:44:00",
   "route": "Pågatåg",
@@ -279550,11 +280154,11 @@
   "first_seen": "2026-12-04T10:20:19",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
-  "realtime": "2026-12-04T11:19:00",
+  "realtime": "2026-12-04T11:46:00",
   "route": "Pågatåg",
-  "scheduled": "2026-12-04T11:19:00",
+  "scheduled": "2026-12-04T11:46:00",
   "start_date": "2026-12-04",
   "station": "Malmö C",
   "train_no": 1416,
@@ -279569,7 +280173,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:40:00",
   "route": "Pågatåg",
@@ -279588,7 +280192,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:40:00",
   "route": "Pågatåg",
@@ -279597,6 +280201,25 @@
   "station": "Triangeln",
   "train_no": 1416,
   "trip_id": "400000000000001521"
+ },
+ "2026-12-04|400000000000001523|Malmö C|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Kävlinge",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:19:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:19:00",
+  "start_date": "2026-12-04",
+  "station": "Malmö C",
+  "train_no": 1418,
+  "trip_id": "400000000000001523"
  },
  "2026-12-04|400000000000001545|Malmö C|arr": {
   "agency": "186",
@@ -281241,7 +281864,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:53:00",
   "route": "Pågatåg",
@@ -281260,7 +281883,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:54:00",
   "route": "Pågatåg",
@@ -281279,7 +281902,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:44:00",
   "route": "Pågatåg",
@@ -281298,7 +281921,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:46:00",
   "route": "Pågatåg",
@@ -281317,7 +281940,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:49:00",
   "route": "Pågatåg",
@@ -281336,7 +281959,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:49:00",
   "route": "Pågatåg",
@@ -281355,7 +281978,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:05:00",
   "route": "Pågatåg",
@@ -281374,13 +281997,32 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:07:00",
   "route": "Pågatåg",
   "scheduled": "2026-12-04T12:07:00",
   "start_date": "2026-12-04",
   "station": "Hyllie",
+  "train_no": 1466,
+  "trip_id": "400000000000001570"
+ },
+ "2026-12-04|400000000000001570|Malmö C|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Kävlinge",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:14:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:14:00",
+  "start_date": "2026-12-04",
+  "station": "Malmö C",
   "train_no": 1466,
   "trip_id": "400000000000001570"
  },
@@ -281393,7 +282035,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:49:00",
   "route": "Pågatåg",
@@ -281412,7 +282054,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:10:00",
   "route": "Pågatåg",
@@ -281431,7 +282073,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:10:00",
   "route": "Pågatåg",
@@ -283331,7 +283973,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:34:00",
   "route": "Pågatåg",
@@ -283350,7 +283992,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:36:00",
   "route": "Pågatåg",
@@ -283388,7 +284030,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:21:00",
   "route": "Pågatåg",
@@ -283445,7 +284087,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:48:00",
   "route": "Pågatåg",
@@ -283464,7 +284106,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:25:00",
   "route": "Pågatåg",
@@ -283483,7 +284125,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:27:00",
   "route": "Pågatåg",
@@ -283502,7 +284144,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:39:00",
   "route": "Pågatåg",
@@ -283521,7 +284163,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:41:00",
   "route": "Pågatåg",
@@ -283540,7 +284182,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:44:00",
   "route": "Pågatåg",
@@ -283559,7 +284201,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:44:00",
   "route": "Pågatåg",
@@ -283568,6 +284210,82 @@
   "station": "Triangeln",
   "train_no": 1513,
   "trip_id": "400000000000001617"
+ },
+ "2026-12-04|400000000000001618|Hyllie|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Helsingborgs central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:12:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:12:00",
+  "start_date": "2026-12-04",
+  "station": "Hyllie",
+  "train_no": 1514,
+  "trip_id": "400000000000001618"
+ },
+ "2026-12-04|400000000000001618|Malmö C|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Helsingborgs central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:19:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:19:00",
+  "start_date": "2026-12-04",
+  "station": "Malmö C",
+  "train_no": 1514,
+  "trip_id": "400000000000001618"
+ },
+ "2026-12-04|400000000000001618|Triangeln|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Helsingborgs central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:15:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:15:00",
+  "start_date": "2026-12-04",
+  "station": "Triangeln",
+  "train_no": 1514,
+  "trip_id": "400000000000001618"
+ },
+ "2026-12-04|400000000000001618|Triangeln|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Helsingborgs central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:15:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:15:00",
+  "start_date": "2026-12-04",
+  "station": "Triangeln",
+  "train_no": 1514,
+  "trip_id": "400000000000001618"
  },
  "2026-12-04|400000000000001649|Lund C|arr": {
   "agency": "186",
@@ -285412,6 +286130,25 @@
   "train_no": 1562,
   "trip_id": "400000000000001667"
  },
+ "2026-12-04|400000000000001668|Hyllie|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Hyllie",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:18:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:18:00",
+  "start_date": "2026-12-04",
+  "station": "Hyllie",
+  "train_no": 1563,
+  "trip_id": "400000000000001668"
+ },
  "2026-12-04|400000000000001668|Lund C|arr": {
   "agency": "186",
   "alerts": [],
@@ -285421,7 +286158,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:55:00",
   "route": "Pågatåg",
@@ -285440,7 +286177,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:57:00",
   "route": "Pågatåg",
@@ -285459,13 +286196,70 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:09:00",
   "route": "Pågatåg",
   "scheduled": "2026-12-04T12:09:00",
   "start_date": "2026-12-04",
   "station": "Malmö C",
+  "train_no": 1563,
+  "trip_id": "400000000000001668"
+ },
+ "2026-12-04|400000000000001668|Malmö C|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Hyllie",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:11:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:11:00",
+  "start_date": "2026-12-04",
+  "station": "Malmö C",
+  "train_no": 1563,
+  "trip_id": "400000000000001668"
+ },
+ "2026-12-04|400000000000001668|Triangeln|arr": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Hyllie",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:14:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:14:00",
+  "start_date": "2026-12-04",
+  "station": "Triangeln",
+  "train_no": 1563,
+  "trip_id": "400000000000001668"
+ },
+ "2026-12-04|400000000000001668|Triangeln|dep": {
+  "agency": "186",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Hyllie",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:14:00",
+  "route": "Pågatåg",
+  "scheduled": "2026-12-04T12:14:00",
+  "start_date": "2026-12-04",
+  "station": "Triangeln",
   "train_no": 1563,
   "trip_id": "400000000000001668"
  },
@@ -285478,7 +286272,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:42:00",
   "route": "Pågatåg",
@@ -285497,7 +286291,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:04:00",
   "route": "Pågatåg",
@@ -285516,7 +286310,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:06:00",
   "route": "Pågatåg",
@@ -285535,7 +286329,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:49:00",
   "route": "Pågatåg",
@@ -285554,7 +286348,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:51:00",
   "route": "Pågatåg",
@@ -285573,7 +286367,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:45:00",
   "route": "Pågatåg",
@@ -285592,7 +286386,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:45:00",
   "route": "Pågatåg",
@@ -287302,7 +288096,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:26:00",
   "route": "Pågatåg",
@@ -287321,7 +288115,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:28:00",
   "route": "Pågatåg",
@@ -287568,7 +288362,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:59:00",
   "route": "Pågatåg",
@@ -287587,7 +288381,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:00:00",
   "route": "Pågatåg",
@@ -287606,7 +288400,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:07:00",
   "route": "Pågatåg",
@@ -287625,7 +288419,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:09:00",
   "route": "Pågatåg",
@@ -287644,7 +288438,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:03:00",
   "route": "Pågatåg",
@@ -287663,7 +288457,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:03:00",
   "route": "Pågatåg",
@@ -287834,7 +288628,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:00:00",
   "route": "Pågatåg",
@@ -287853,7 +288647,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:01:00",
   "route": "Pågatåg",
@@ -287872,7 +288666,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:32:00",
   "route": "Pågatåg",
@@ -287891,7 +288685,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:34:00",
   "route": "Pågatåg",
@@ -287910,7 +288704,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:51:00",
   "route": "Pågatåg",
@@ -287929,7 +288723,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:53:00",
   "route": "Pågatåg",
@@ -287948,7 +288742,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:56:00",
   "route": "Pågatåg",
@@ -287967,7 +288761,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:56:00",
   "route": "Pågatåg",
@@ -289867,7 +290661,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:29:00",
   "route": "Pågatåg",
@@ -289886,7 +290680,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:30:00",
   "route": "Pågatåg",
@@ -289905,7 +290699,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:56:00",
   "route": "Pågatåg",
@@ -289924,7 +290718,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:58:00",
   "route": "Pågatåg",
@@ -289943,7 +290737,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:37:00",
   "route": "Pågatåg",
@@ -289962,7 +290756,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:39:00",
   "route": "Pågatåg",
@@ -289981,7 +290775,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:33:00",
   "route": "Pågatåg",
@@ -290000,7 +290794,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:33:00",
   "route": "Pågatåg",
@@ -290171,7 +290965,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:30:00",
   "route": "Pågatåg",
@@ -290190,7 +290984,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:31:00",
   "route": "Pågatåg",
@@ -290247,7 +291041,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:21:00",
   "route": "Pågatåg",
@@ -290266,7 +291060,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:23:00",
   "route": "Pågatåg",
@@ -290285,7 +291079,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:26:00",
   "route": "Pågatåg",
@@ -290304,7 +291098,7 @@
   "first_seen": "2026-12-04T10:30:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:26:00",
   "route": "Pågatåg",
@@ -290323,7 +291117,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:02:00",
   "route": "Pågatåg",
@@ -290342,7 +291136,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:04:00",
   "route": "Pågatåg",
@@ -291653,7 +292447,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:44:00",
   "route": "486",
@@ -291672,7 +292466,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:31:00",
   "route": "486",
@@ -291786,7 +292580,7 @@
   "first_seen": "2026-12-04T10:40:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:40:00",
   "route": "523",
@@ -291805,7 +292599,7 @@
   "first_seen": "2026-12-04T10:50:13",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:41:00",
   "route": "523",
@@ -291824,7 +292618,7 @@
   "first_seen": "2026-12-04T11:00:14",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T11:53:00",
   "route": "523",
@@ -292119,6 +292913,25 @@
   "train_no": 6344,
   "trip_id": "740534006344000001"
  },
+ "2026-12-04|740536051720000001|Lund C|dep": {
+  "agency": "SJ AB",
+  "alerts": [],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Stockholm Central",
+  "first_seen": "2026-12-04T11:20:15",
+  "is_realtime": false,
+  "kind": "dep",
+  "last_seen": "2026-12-04T11:20:15",
+  "max_delay_s": 0,
+  "realtime": "2026-12-04T12:19:00",
+  "route": "536",
+  "scheduled": "2026-12-04T12:19:00",
+  "start_date": "2026-12-04",
+  "station": "Lund C",
+  "train_no": 51720,
+  "trip_id": "740536051720000001"
+ },
  "2026-12-04|740536051720000001|Malmö C|dep": {
   "agency": "SJ AB",
   "alerts": [],
@@ -292128,7 +292941,7 @@
   "first_seen": "2026-12-04T11:10:16",
   "is_realtime": false,
   "kind": "dep",
-  "last_seen": "2026-12-04T11:10:16",
+  "last_seen": "2026-12-04T11:20:15",
   "max_delay_s": 0,
   "realtime": "2026-12-04T12:07:00",
   "route": "536",
