@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T23:47",
+ "updated": "2026-12-06T00:07",
  "history_updated": "2026-12-05T21:12",
- "live_updated": "2026-12-05T23:33",
+ "live_updated": "2026-12-05T23:53",
  "ok": false,
  "problems": [
   "2026-11-15: the archive is missing 22 of 430 trains Trafikverket saw (e.g. 1001, 1100, 1114, 1116, 1243)",
@@ -618,13 +618,6 @@
  "waiting": [],
  "days": [
   {
-   "d": "2026-10-05",
-   "hist": 519,
-   "live": 0,
-   "any": 0,
-   "state": "ok"
-  },
-  {
    "d": "2026-10-06",
    "hist": 516,
    "live": 0,
@@ -1042,6 +1035,13 @@
    "hist": 0,
    "live": 585,
    "any": 579,
+   "state": "recent"
+  },
+  {
+   "d": "2026-12-05",
+   "hist": 0,
+   "live": 136,
+   "any": 509,
    "state": "recent"
   }
  ]
