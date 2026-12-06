@@ -347812,14 +347812,16 @@
  },
  "2026-12-05|121120000388330585|Kastrup|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
   "delay_s": 0,
   "direction": "Lund C",
   "first_seen": "2026-12-06T01:53:15",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-06T01:53:15",
+  "last_seen": "2026-12-06T02:13:23",
   "max_delay_s": 0,
   "realtime": "2026-12-06T02:53:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
@@ -347831,14 +347833,16 @@
  },
  "2026-12-05|121120000388330585|København H|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
   "delay_s": 0,
   "direction": "Lund C",
   "first_seen": "2026-12-06T01:50:32",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-06T01:53:15",
+  "last_seen": "2026-12-06T02:13:23",
   "max_delay_s": 0,
   "realtime": "2026-12-06T02:36:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
@@ -347850,14 +347854,16 @@
  },
  "2026-12-05|121120000388330585|Ørestad|arr": {
   "agency": "110",
-  "alerts": [],
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
   "canceled": false,
   "delay_s": 0,
   "direction": "Lund C",
   "first_seen": "2026-12-06T01:50:32",
   "is_realtime": false,
   "kind": "arr",
-  "last_seen": "2026-12-06T01:53:15",
+  "last_seen": "2026-12-06T02:13:23",
   "max_delay_s": 0,
   "realtime": "2026-12-06T02:46:00",
   "route": "Ø Karlskrona - Kristianstad - Malmö - København",
@@ -348537,6 +348543,69 @@
   "station": "Ørestad",
   "train_no": 1165,
   "trip_id": "121120000397083067"
+ },
+ "2026-12-05|121120000397083086|Kastrup|arr": {
+  "agency": "110",
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Østerport",
+  "first_seen": "2026-12-06T02:13:23",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-06T02:13:23",
+  "max_delay_s": 0,
+  "realtime": "2026-12-06T02:55:00",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-12-06T02:55:00",
+  "start_date": "2026-12-05",
+  "station": "Kastrup",
+  "train_no": 1181,
+  "trip_id": "121120000397083086"
+ },
+ "2026-12-05|121120000397083086|København H|arr": {
+  "agency": "110",
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Østerport",
+  "first_seen": "2026-12-06T02:13:23",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-06T02:13:23",
+  "max_delay_s": 0,
+  "realtime": "2026-12-06T03:10:00",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-12-06T03:10:00",
+  "start_date": "2026-12-05",
+  "station": "København H",
+  "train_no": 1181,
+  "trip_id": "121120000397083086"
+ },
+ "2026-12-05|121120000397083086|Ørestad|arr": {
+  "agency": "110",
+  "alerts": [
+   "Stopp i tågtrafiken"
+  ],
+  "canceled": false,
+  "delay_s": 0,
+  "direction": "Østerport",
+  "first_seen": "2026-12-06T02:13:23",
+  "is_realtime": false,
+  "kind": "arr",
+  "last_seen": "2026-12-06T02:13:23",
+  "max_delay_s": 0,
+  "realtime": "2026-12-06T03:02:00",
+  "route": "Ø Karlskrona - Kristianstad - Malmö - København",
+  "scheduled": "2026-12-06T03:02:00",
+  "start_date": "2026-12-05",
+  "station": "Ørestad",
+  "train_no": 1181,
+  "trip_id": "121120000397083086"
  },
  "2026-12-05|121120000397083124|Kastrup|arr": {
   "agency": "110",
