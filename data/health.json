@@ -1,16 +1,9 @@
 {
- "updated": "2026-12-14T12:20",
- "history_updated": "2026-12-14T04:20",
+ "updated": "2026-12-14T12:27",
+ "history_updated": "2026-12-14T12:20",
  "live_updated": "2026-12-14T12:20",
- "ok": false,
- "problems": [
-  "2026-11-15: the archive is missing 22 of 430 trains Trafikverket saw (e.g. 1001, 1100, 1114, 1116, 1243)",
-  "2026-11-22: the archive is missing 22 of 435 trains Trafikverket saw (e.g. 1001, 1110, 1160, 1243, 1244)",
-  "2026-11-29: the archive is missing 27 of 432 trains Trafikverket saw (e.g. 1001, 1008, 1036, 1051, 1060)",
-  "2026-12-11: the archive is missing 35 of 489 trains Trafikverket saw (e.g. 1023, 1031, 1039, 1047, 1055)",
-  "2026-12-12: the archive is missing 43 of 449 trains Trafikverket saw (e.g. 1001, 1004, 1031, 1037, 1039)",
-  "2026-12-13: the archive is missing 46 of 441 trains Trafikverket saw (e.g. 1001, 1160, 1162, 1164, 1165)"
- ],
+ "ok": true,
+ "problems": [],
  "cross": [
   {
    "d": "2026-11-11",
