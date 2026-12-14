@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T00:07",
+ "updated": "2026-12-15T00:27",
  "history_updated": "2026-12-14T20:32",
- "live_updated": "2026-12-14T23:53",
+ "live_updated": "2026-12-15T00:13",
  "ok": true,
  "problems": [],
  "cross": [
@@ -1181,14 +1181,14 @@
   {
    "d": "2026-10-29",
    "hist": 510,
-   "live": 3,
+   "live": 0,
    "any": 0,
    "state": "ok"
   },
   {
    "d": "2026-10-30",
    "hist": 528,
-   "live": 460,
+   "live": 0,
    "any": 0,
    "state": "ok"
   },
