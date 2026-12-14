@@ -189,6 +189,37 @@ def regional(owner):
     return not owner or not any(owner.startswith(x) for x in NOT_REGIONAL)
 
 
+def claimable_missing(today, seen, days=61):
+    """Trains Trafikverket saw that could be claimed for (cancelled, or 20+ min late somewhere) but that neither the
+    official archive (history.json) nor the live log (delays.json) has, over the whole two-month claim window.
+    Without this they never reach Your commute (7 Dec QA: 28 such trains, mostly cancelled Pågatåg around Lund–Hyllie).
+    Only regional trains through the City Tunnel, the same set the health check compares."""
+    known = set()
+    for name in ("history.json", "delays.json"):
+        p = OUT.parent / name
+        if p.exists():
+            known |= {(t["d"], str(t["n"])) for t in json.loads(p.read_text()).get("trains", [])}
+    tunnel = {STOPS.index("Triangeln"), STOPS.index("Hyllie")}
+    add = []
+    for k in range(days, -1, -1):
+        f = OUT / f"{(today - timedelta(days=k)).isoformat()}.json"
+        if not f.exists():
+            continue
+        doc = json.loads(f.read_text())
+        fst = doc.get("stops", STOPS)
+        for t in doc.get("trains", []):
+            key = (t["d"], str(t["n"]))
+            if key in known or key in seen or not regional(t.get("o")):
+                continue
+            s = [[STOPS.index(fst[x[0]])] + list(x[1:]) for x in t["s"] if fst[x[0]] in STOPS]
+            if not any(x[0] in tunnel for x in s):
+                continue
+            if t.get("c") or max([x[2] or 0 for x in s if len(x) > 2] + [0]) >= 20:
+                add.append({"d": t["d"], "n": t["n"], "c": t.get("c", 0), "s": s})
+                seen.add(key)
+    return add
+
+
 def write_recent_extra(today, days=30):
     """data/recent_extra.json: trains that call at the Malmö–Älmhult line stops, for days the official history
     (history.json) doesn't have yet. The app merges it with history and the live log, so the line has recent days too."""
@@ -217,6 +248,7 @@ def write_recent_extra(today, days=30):
             rows = [r for v in trv["days"][d].values() for r in v]
             got = [t for t in build(trv_sig, date.fromisoformat(d), rows) if regional(t.get("o"))]
         out += [{k: v for k, v in t.items() if k != "o"} for t in got]
+    out += claimable_missing(today, {(t["d"], str(t["n"])) for t in out})
     doc = {"example": False, "updated": datetime.now(TZ).strftime("%Y-%m-%dT%H:%M"), "stops": STOPS, "trains": out}
     (OUT.parent / "recent_extra.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")))
     print("recent_extra.json:", len(out), "trains", flush=True)

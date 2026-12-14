@@ -3,7 +3,7 @@
     TRAFIKVERKET_KEY=... python tools/trv_route.py "Göteborg C" "Trollhättan C" 2026-09-07 2026-11-06 data/trollhattan_trv.json
 Writes every advertised train (both directions) with planned/actual times at both stations.
 """
-import json, os, sys, urllib.request, urllib.error
+import http.client, json, os, sys, time, urllib.request, urllib.error
 from datetime import date, timedelta
 
 URL = "https://api.trafikinfo.trafikverket.se/v2/data.json"
@@ -13,12 +13,22 @@ KEY = os.environ.get("TRAFIKVERKET_KEY", "").strip()
 def ask(query):
     body = f'<REQUEST><LOGIN authenticationkey="{KEY}"/>{query}</REQUEST>'.encode("utf-8")
     req = urllib.request.Request(URL, data=body, headers={"Content-Type": "text/xml"})
-    try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            res = json.loads(r.read())["RESPONSE"]["RESULT"][0]
-    except urllib.error.HTTPError as e:
-        msg = e.read().decode("utf-8", "replace").replace(KEY, "***")
-        raise RuntimeError(f"HTTP {e.code}: {msg[:600]}")
+    for attempt in (1, 2):  # Trafikverket sometimes drops the connection (6 Dec, 30 Nov): one retry before failing
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                res = json.loads(r.read())["RESPONSE"]["RESULT"][0]
+            break
+        except urllib.error.HTTPError as e:
+            if e.code >= 500 and attempt == 1:
+                time.sleep(20)
+                continue
+            msg = e.read().decode("utf-8", "replace").replace(KEY, "***")
+            raise RuntimeError(f"HTTP {e.code}: {msg[:600]}")
+        except (http.client.RemoteDisconnected, ConnectionResetError, TimeoutError, urllib.error.URLError):
+            if attempt == 2:
+                raise
+            print("Trafikverket dropped the connection, retrying once in 20 s", flush=True)
+            time.sleep(20)
     if "ERROR" in res:
         raise RuntimeError(res["ERROR"])
     return res

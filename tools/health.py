@@ -46,6 +46,33 @@ def numbers(name_or_path, tunnel_only=False):
     return out
 
 
+def claimable_gaps(today, min_age=2):
+    """Days (at least min_age days old) with a train that was cancelled or 20+ min late per Trafikverket, runs through the
+    City Tunnel, and is in none of the files the app loads (history, live log, recent_extra). Those claims never reach Your commute."""
+    have = set()
+    for name in ("history.json", "delays.json", "recent_extra.json"):
+        p = ROOT / name
+        if p.exists():
+            have |= {(t["d"], str(t["n"])) for t in json.loads(p.read_text()).get("trains", [])}
+    out = {}
+    for f in sorted((ROOT / "anytrip").glob("*.json")):
+        k = f.stem
+        try:
+            if (today - date.fromisoformat(k)).days < min_age:
+                continue
+            doc = json.loads(f.read_text())
+        except Exception:
+            continue
+        tv = numbers(f, tunnel_only=True).get(k, set())
+        for t in doc.get("trains", []):
+            n = str(t["n"])
+            if n not in tv or (k, n) in have:
+                continue
+            if t.get("c") or max([x[2] or 0 for x in t["s"] if len(x) > 2] + [0]) >= 20:
+                out.setdefault(k, []).append(n)
+    return out
+
+
 def main():
     hist, hist_upd = counts("history.json")
     live, live_upd = counts("delays.json")
@@ -85,8 +112,10 @@ def main():
         tv = numbers(f, tunnel_only=True).get(k, set())
         miss_hist, miss_tv = sorted(tv - hist_n[k]), sorted(hist_n[k] - tv)
         cross.append({"d": k, "trafikverket": len(tv), "archive": len(hist_n[k]), "only_trafikverket": miss_hist[:40], "only_archive": miss_tv[:40]})
-        if len(miss_hist) > 0.05 * max(1, len(tv)):
-            problems.append(f"{k}: the archive is missing {len(miss_hist)} of {len(tv)} trains Trafikverket saw (e.g. {', '.join(miss_hist[:5])})")
+        # the archive regularly lacks some trains (on Sundays ~5-6%, mostly Lund–Hyllie locals): shown as information only.
+        # What matters is whether the app can still see every train someone could claim for: see claimable_gaps() below.
+    for k, gone in claimable_gaps(today).items():
+        problems.append(f"{k}: {len(gone)} claimable train(s) Trafikverket saw are in none of the app's files (e.g. {', '.join(gone[:5])})")
     now = datetime.now(TZ)
     def stale(label, iso):
         if not iso:

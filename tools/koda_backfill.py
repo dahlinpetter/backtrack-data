@@ -134,8 +134,12 @@ def parse_hour(files, stop_map, train_trips, trains, step):
                 if not label:
                     continue
                 s = t["stops"].setdefault(label, {})
+                # a skipped stop is cancelled at that stop only, and only if the last snapshot still says so
+                # (a skip that's later withdrawn used to mark the whole train cancelled: 14 Dec QA, 222 trains)
                 if su.schedule_relationship == 1:  # SKIPPED
-                    t["c"] = 1
+                    s["skip"] = 1
+                elif su.HasField("arrival") or su.HasField("departure"):
+                    s["skip"] = 0
                 if su.HasField("arrival") and su.arrival.time:
                     s["arr_t"], s["arr_d"] = su.arrival.time, su.arrival.delay
                 if su.HasField("departure") and su.departure.time:
@@ -155,6 +159,7 @@ def to_doc(trains):
     out = []
     for (sd, tid), t in trains.items():
         s_list = []
+        c = t["c"]
         # the train's own service date (GTFS start_date), not the date at whichever stop came last:
         # a 23:50 train reaching Copenhagen at 00:20 still belongs to the day it set off
         sday = datetime.strptime(sd, "%Y%m%d").date() if sd and str(sd).isdigit() and len(str(sd)) == 8 else None
@@ -163,6 +168,8 @@ def to_doc(trains):
             dep_t = s.get("dep_t") or s.get("arr_t")
             arr_t = s.get("arr_t") or s.get("dep_t")
             if not dep_t:
+                if s.get("skip"):  # still skipped at the end and no time to put it at: the old, whole-train flag
+                    c = 1
                 continue
             dep_sched = dep_t - (s.get("dep_d") if s.get("dep_t") else s.get("arr_d", 0))
             arr_sched = arr_t - (s.get("arr_d") if s.get("arr_t") else s.get("dep_d", 0))
@@ -171,10 +178,10 @@ def to_doc(trains):
             day = day or dday
             delay = round(max(s.get("arr_d", s.get("dep_d", 0)), 0) / 60)
             dd = round(max(s["dep_d"], 0) / 60) if s.get("dep_t") else None
-            s_list.append([ORDER.index(label), dmin, delay, amin, dd])
+            s_list.append([ORDER.index(label), dmin, delay, amin, dd] + ([2] if s.get("skip") else []))
         if len(s_list) >= 2 and day:
             s_list.sort(key=lambda x: x[1])
-            out.append({"d": day, "n": t["n"], "c": t["c"], "s": s_list})
+            out.append({"d": day, "n": t["n"], "c": c, "s": s_list})
     out.sort(key=lambda t: (t["d"], t["s"][0][1]))
     return out
 
