@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:55Z",
+ "updated": "2026-12-15T11:32Z",
  "ticket": 2670,
  "periods": {
   "last_30_days": {
@@ -53,9 +53,9 @@
     },
     {
      "window": "09:30-10:30",
-     "trains": 86,
+     "trains": 88,
      "late": 4,
-     "share": 4.7,
+     "share": 4.5,
      "days_with_claim": 4,
      "typical_cash": 67,
      "typical_code": 100,
@@ -172,9 +172,9 @@
     },
     {
      "window": "09:30-10:30",
-     "trains": 170,
+     "trains": 172,
      "late": 10,
-     "share": 5.9,
+     "share": 5.8,
      "days_with_claim": 8,
      "typical_cash": 184,
      "typical_code": 275,
@@ -529,9 +529,9 @@
     },
     {
      "window": "09:30-10:30",
-     "trains": 42,
+     "trains": 44,
      "late": 2,
-     "share": 4.8,
+     "share": 4.5,
      "days_with_claim": 2,
      "typical_cash": 33,
      "typical_code": 50,
