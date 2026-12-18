@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-17T17:14Z",
+ "updated": "2026-12-18T03:33Z",
  "ticket": 2670,
  "periods": {
   "last_30_days": {
-   "first": "2026-11-18",
-   "last": "2026-12-17",
+   "first": "2026-11-19",
+   "last": "2026-12-18",
    "weekdays": 22,
    "to_work": [
     {
      "window": "05:30-06:30",
-     "trains": 88,
+     "trains": 84,
      "late": 3,
-     "share": 3.4,
+     "share": 3.6,
      "days_with_claim": 3,
      "typical_cash": 50,
      "typical_code": 75,
@@ -20,9 +20,9 @@
     },
     {
      "window": "06:30-07:30",
-     "trains": 132,
+     "trains": 126,
      "late": 5,
-     "share": 3.8,
+     "share": 4.0,
      "days_with_claim": 1,
      "typical_cash": 56,
      "typical_code": 83,
@@ -31,9 +31,9 @@
     },
     {
      "window": "07:30-08:30",
-     "trains": 132,
+     "trains": 126,
      "late": 6,
-     "share": 4.5,
+     "share": 4.8,
      "days_with_claim": 3,
      "typical_cash": 72,
      "typical_code": 108,
@@ -42,9 +42,9 @@
     },
     {
      "window": "08:30-09:30",
-     "trains": 88,
+     "trains": 84,
      "late": 3,
-     "share": 3.4,
+     "share": 3.6,
      "days_with_claim": 2,
      "typical_cash": 50,
      "typical_code": 75,
@@ -53,22 +53,22 @@
     },
     {
      "window": "09:30-10:30",
-     "trains": 88,
-     "late": 4,
-     "share": 4.5,
-     "days_with_claim": 4,
-     "typical_cash": 67,
-     "typical_code": 100,
-     "up_to_cash": 267,
-     "up_to_code": 400
+     "trains": 84,
+     "late": 3,
+     "share": 3.6,
+     "days_with_claim": 3,
+     "typical_cash": 50,
+     "typical_code": 75,
+     "up_to_cash": 200,
+     "up_to_code": 300
     }
    ],
    "home": [
     {
      "window": "14:30-15:30",
-     "trains": 84,
+     "trains": 80,
      "late": 2,
-     "share": 2.4,
+     "share": 2.5,
      "days_with_claim": 2,
      "typical_cash": 33,
      "typical_code": 50,
@@ -77,9 +77,9 @@
     },
     {
      "window": "15:30-16:30",
-     "trains": 92,
+     "trains": 88,
      "late": 4,
-     "share": 4.3,
+     "share": 4.5,
      "days_with_claim": 2,
      "typical_cash": 67,
      "typical_code": 100,
@@ -88,9 +88,9 @@
     },
     {
      "window": "16:30-17:30",
-     "trains": 154,
+     "trains": 147,
      "late": 4,
-     "share": 2.6,
+     "share": 2.7,
      "days_with_claim": 3,
      "typical_cash": 52,
      "typical_code": 79,
@@ -99,14 +99,14 @@
     },
     {
      "window": "17:30-18:30",
-     "trains": 110,
-     "late": 3,
-     "share": 2.7,
-     "days_with_claim": 2,
-     "typical_cash": 47,
-     "typical_code": 70,
-     "up_to_cash": 167,
-     "up_to_code": 250
+     "trains": 105,
+     "late": 1,
+     "share": 1.0,
+     "days_with_claim": 1,
+     "typical_cash": 13,
+     "typical_code": 20,
+     "up_to_cash": 67,
+     "up_to_code": 100
     },
     {
      "window": "18:30-19:30",
@@ -123,8 +123,8 @@
   },
   "last_2_months": {
    "first": "2026-10-19",
-   "last": "2026-12-17",
-   "weekdays": 44,
+   "last": "2026-12-18",
+   "weekdays": 45,
    "to_work": [
     {
      "window": "05:30-06:30",
@@ -229,7 +229,7 @@
     },
     {
      "window": "18:30-19:30",
-     "trains": 163,
+     "trains": 167,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -241,15 +241,15 @@
    ]
   },
   "2026-10": {
-   "first": "2026-10-16",
+   "first": "2026-10-19",
    "last": "2026-10-30",
-   "weekdays": 11,
+   "weekdays": 10,
    "to_work": [
     {
      "window": "05:30-06:30",
-     "trains": 44,
+     "trains": 40,
      "late": 4,
-     "share": 9.1,
+     "share": 10.0,
      "days_with_claim": 1,
      "typical_cash": 67,
      "typical_code": 100,
@@ -258,9 +258,9 @@
     },
     {
      "window": "06:30-07:30",
-     "trains": 65,
+     "trains": 59,
      "late": 7,
-     "share": 10.8,
+     "share": 11.9,
      "days_with_claim": 2,
      "typical_cash": 78,
      "typical_code": 117,
@@ -269,9 +269,9 @@
     },
     {
      "window": "07:30-08:30",
-     "trains": 66,
+     "trains": 60,
      "late": 8,
-     "share": 12.1,
+     "share": 13.3,
      "days_with_claim": 2,
      "typical_cash": 100,
      "typical_code": 150,
@@ -280,20 +280,20 @@
     },
     {
      "window": "08:30-09:30",
-     "trains": 43,
-     "late": 8,
-     "share": 18.6,
-     "days_with_claim": 4,
-     "typical_cash": 159,
-     "typical_code": 238,
-     "up_to_cash": 334,
-     "up_to_code": 501
+     "trains": 40,
+     "late": 7,
+     "share": 17.5,
+     "days_with_claim": 3,
+     "typical_cash": 125,
+     "typical_code": 188,
+     "up_to_cash": 234,
+     "up_to_code": 350
     },
     {
      "window": "09:30-10:30",
-     "trains": 44,
+     "trains": 40,
      "late": 5,
-     "share": 11.4,
+     "share": 12.5,
      "days_with_claim": 3,
      "typical_cash": 83,
      "typical_code": 125,
@@ -304,7 +304,7 @@
    "home": [
     {
      "window": "14:30-15:30",
-     "trains": 43,
+     "trains": 39,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -315,9 +315,9 @@
     },
     {
      "window": "15:30-16:30",
-     "trains": 42,
+     "trains": 38,
      "late": 1,
-     "share": 2.4,
+     "share": 2.6,
      "days_with_claim": 1,
      "typical_cash": 22,
      "typical_code": 33,
@@ -326,9 +326,9 @@
     },
     {
      "window": "16:30-17:30",
-     "trains": 68,
+     "trains": 61,
      "late": 1,
-     "share": 1.5,
+     "share": 1.6,
      "days_with_claim": 1,
      "typical_cash": 10,
      "typical_code": 14,
@@ -337,9 +337,9 @@
     },
     {
      "window": "17:30-18:30",
-     "trains": 45,
+     "trains": 40,
      "late": 1,
-     "share": 2.2,
+     "share": 2.5,
      "days_with_claim": 1,
      "typical_cash": 13,
      "typical_code": 20,
@@ -348,7 +348,7 @@
     },
     {
      "window": "18:30-19:30",
-     "trains": 35,
+     "trains": 31,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -480,8 +480,8 @@
   },
   "2026-12": {
    "first": "2026-12-01",
-   "last": "2026-12-17",
-   "weekdays": 13,
+   "last": "2026-12-18",
+   "weekdays": 14,
    "to_work": [
     {
      "window": "05:30-06:30",
@@ -586,7 +586,7 @@
     },
     {
      "window": "18:30-19:30",
-     "trains": 48,
+     "trains": 52,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
