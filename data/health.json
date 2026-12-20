@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T23:47",
+ "updated": "2026-12-21T00:07",
  "history_updated": "2026-12-20T17:17",
- "live_updated": "2026-12-20T23:33",
+ "live_updated": "2026-12-21T00:01",
  "ok": true,
  "problems": [],
  "cross": [
@@ -1340,13 +1340,6 @@
  "waiting": [],
  "days": [
   {
-   "d": "2026-10-20",
-   "hist": 517,
-   "live": 0,
-   "any": 0,
-   "state": "ok"
-  },
-  {
    "d": "2026-10-21",
    "hist": 517,
    "live": 0,
@@ -1447,14 +1440,14 @@
   {
    "d": "2026-11-04",
    "hist": 512,
-   "live": 1,
+   "live": 0,
    "any": 0,
    "state": "ok"
   },
   {
    "d": "2026-11-05",
    "hist": 509,
-   "live": 464,
+   "live": 8,
    "any": 0,
    "state": "ok"
   },
@@ -1765,6 +1758,13 @@
    "live": 146,
    "any": 505,
    "state": "ok"
+  },
+  {
+   "d": "2026-12-20",
+   "hist": 0,
+   "live": 138,
+   "any": 500,
+   "state": "recent"
   }
  ]
 }
