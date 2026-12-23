@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:20Z",
+ "updated": "2026-12-23T11:20Z",
  "ticket": 2670,
  "periods": {
   "last_30_days": {
@@ -54,13 +54,13 @@
     {
      "window": "09:30-10:30",
      "trains": 88,
-     "late": 3,
-     "share": 3.4,
-     "days_with_claim": 3,
-     "typical_cash": 50,
-     "typical_code": 75,
-     "up_to_cash": 200,
-     "up_to_code": 300
+     "late": 4,
+     "share": 4.5,
+     "days_with_claim": 4,
+     "typical_cash": 67,
+     "typical_code": 100,
+     "up_to_cash": 267,
+     "up_to_code": 400
     }
    ],
    "home": [
@@ -173,13 +173,13 @@
     {
      "window": "09:30-10:30",
      "trains": 172,
-     "late": 7,
-     "share": 4.1,
-     "days_with_claim": 7,
-     "typical_cash": 134,
-     "typical_code": 200,
-     "up_to_cash": 534,
-     "up_to_code": 801
+     "late": 8,
+     "share": 4.7,
+     "days_with_claim": 8,
+     "typical_cash": 150,
+     "typical_code": 225,
+     "up_to_cash": 601,
+     "up_to_code": 901
     }
    ],
    "home": [
@@ -411,13 +411,13 @@
     {
      "window": "09:30-10:30",
      "trains": 68,
-     "late": 2,
-     "share": 2.9,
-     "days_with_claim": 2,
-     "typical_cash": 33,
-     "typical_code": 50,
-     "up_to_cash": 134,
-     "up_to_code": 200
+     "late": 3,
+     "share": 4.4,
+     "days_with_claim": 3,
+     "typical_cash": 50,
+     "typical_code": 75,
+     "up_to_cash": 200,
+     "up_to_code": 300
     }
    ],
    "home": [
