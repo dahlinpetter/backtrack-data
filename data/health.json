@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T23:47",
+ "updated": "2026-12-24T00:07",
  "history_updated": "2026-12-23T18:55",
- "live_updated": "2026-12-23T23:46",
+ "live_updated": "2026-12-23T23:53",
  "ok": true,
  "problems": [],
  "cross": [
@@ -1393,13 +1393,6 @@
  "waiting": [],
  "days": [
   {
-   "d": "2026-10-23",
-   "hist": 543,
-   "live": 0,
-   "any": 0,
-   "state": "ok"
-  },
-  {
    "d": "2026-10-24",
    "hist": 459,
    "live": 0,
@@ -1818,6 +1811,13 @@
    "live": 581,
    "any": 564,
    "state": "ok"
+  },
+  {
+   "d": "2026-12-23",
+   "hist": 0,
+   "live": 577,
+   "any": 564,
+   "state": "recent"
   }
  ]
 }
