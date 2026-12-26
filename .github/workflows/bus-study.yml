@@ -1,0 +1,42 @@
+name: Bus study (one-off)
+on:
+  push:
+    branches: [bus-study]
+    paths: [".github/workflows/bus-study.yml", "tools/bus_study.py"]
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ["2026-10-26 2026-11-04", "2026-11-05 2026-11-14", "2026-11-15 2026-11-24", "2026-11-25 2026-12-04", "2026-12-05 2026-12-14", "2026-12-15 2026-12-25"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install gtfs-realtime-bindings==1.0.0 protobuf >/dev/null && sudo apt-get install -y p7zip-full >/dev/null
+      - name: Collect
+        env: {KODA_KEY: "${{ secrets.KODA_KEY }}"}
+        run: |
+          set -- ${{ matrix.part }}
+          python tools/bus_study.py --start $1 --end $2 --out part-$1.json
+      - uses: actions/upload-artifact@v4
+        with: {name: "part-${{ strategy.job-index }}", path: "part-*.json"}
+  combine:
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: parts, merge-multiple: true}
+      - run: |
+          mkdir -p study
+          python tools/bus_study.py --combine parts/*.json --out study/bus_study
+          mkdir -p study/parts && for f in parts/*.json; do gzip -c "$f" > "study/parts/$(basename "$f").gz"; done
+          ls -la parts study
+          git config user.name "Claude" && git config user.email "noreply@anthropic.com"
+          git add study && git commit -m "Bus study results" && git push
