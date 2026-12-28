@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:59Z",
+ "updated": "2026-12-28T21:34Z",
  "ticket": 2670,
  "periods": {
   "last_30_days": {
@@ -66,7 +66,7 @@
    "home": [
     {
      "window": "14:30-15:30",
-     "trains": 70,
+     "trains": 73,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -77,7 +77,7 @@
     },
     {
      "window": "15:30-16:30",
-     "trains": 88,
+     "trains": 93,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -88,7 +88,7 @@
     },
     {
      "window": "16:30-17:30",
-     "trains": 136,
+     "trains": 143,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -99,7 +99,7 @@
     },
     {
      "window": "17:30-18:30",
-     "trains": 98,
+     "trains": 103,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -110,7 +110,7 @@
     },
     {
      "window": "18:30-19:30",
-     "trains": 78,
+     "trains": 82,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -185,9 +185,9 @@
    "home": [
     {
      "window": "14:30-15:30",
-     "trains": 157,
+     "trains": 160,
      "late": 5,
-     "share": 3.2,
+     "share": 3.1,
      "days_with_claim": 3,
      "typical_cash": 83,
      "typical_code": 125,
@@ -196,7 +196,7 @@
     },
     {
      "window": "15:30-16:30",
-     "trains": 174,
+     "trains": 179,
      "late": 6,
      "share": 3.4,
      "days_with_claim": 4,
@@ -207,7 +207,7 @@
     },
     {
      "window": "16:30-17:30",
-     "trains": 286,
+     "trains": 293,
      "late": 4,
      "share": 1.4,
      "days_with_claim": 3,
@@ -218,9 +218,9 @@
     },
     {
      "window": "17:30-18:30",
-     "trains": 202,
+     "trains": 207,
      "late": 3,
-     "share": 1.5,
+     "share": 1.4,
      "days_with_claim": 2,
      "typical_cash": 47,
      "typical_code": 70,
@@ -229,7 +229,7 @@
     },
     {
      "window": "18:30-19:30",
-     "trains": 162,
+     "trains": 166,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -423,7 +423,7 @@
    "home": [
     {
      "window": "14:30-15:30",
-     "trains": 66,
+     "trains": 69,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -434,7 +434,7 @@
     },
     {
      "window": "15:30-16:30",
-     "trains": 84,
+     "trains": 89,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -445,7 +445,7 @@
     },
     {
      "window": "16:30-17:30",
-     "trains": 129,
+     "trains": 136,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -456,7 +456,7 @@
     },
     {
      "window": "17:30-18:30",
-     "trains": 93,
+     "trains": 98,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
@@ -467,7 +467,7 @@
     },
     {
      "window": "18:30-19:30",
-     "trains": 74,
+     "trains": 78,
      "late": 0,
      "share": 0.0,
      "days_with_claim": 0,
