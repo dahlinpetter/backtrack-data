@@ -153,6 +153,13 @@ def real_dk(trains, day):
                     continue
                 t["s"][k] = [x[0], r[1], r[2], r[3], r[4] if len(r) > 4 else None]
                 n += 1
+        # Danish stops Trafikverket left out (since 15 Dec 2026 no train from Denmark into Sweden gets them,
+        # so the app's Other trips lost every trip from Copenhagen): take them from the live log
+        have = {x[0] for x in t["s"]}
+        add = [[i, r[1], r[2], r[3], r[4] if len(r) > 4 else None] for i, r in real.items() if i in DK_OFFSET and i not in have]
+        if add:
+            t["s"] = sorted(t["s"] + add, key=lambda x: x[1])
+            n += len(add)
     return n
 
 
