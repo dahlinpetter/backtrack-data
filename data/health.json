@@ -1,9 +1,11 @@
 {
- "updated": "2026-12-29T00:07",
+ "updated": "2026-12-29T00:13",
  "history_updated": "2026-12-28T22:34",
- "live_updated": "2026-12-28T23:53",
- "ok": true,
- "problems": [],
+ "live_updated": "2026-12-29T00:13",
+ "ok": false,
+ "problems": [
+  "2026-11-13: 1 claimable train(s) Trafikverket saw are in none of the app's files (e.g. 1734)"
+ ],
  "cross": [
   {
    "d": "2026-11-11",
@@ -1603,14 +1605,14 @@
   {
    "d": "2026-11-12",
    "hist": 517,
-   "live": 3,
+   "live": 0,
    "any": 545,
    "state": "ok"
   },
   {
    "d": "2026-11-13",
    "hist": 559,
-   "live": 539,
+   "live": 0,
    "any": 552,
    "state": "ok"
   },
@@ -1925,7 +1927,7 @@
   {
    "d": "2026-12-28",
    "hist": 0,
-   "live": 552,
+   "live": 560,
    "any": 561,
    "state": "recent"
   }
