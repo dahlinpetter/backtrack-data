@@ -1,6 +1,6 @@
 name: Collect arrivals in Denmark (all day, every day)
 # Trafikverket only reports Swedish stations, so real arrival times at Kastrup, Ørestad and København H
-# come from Trafiklab's boards. 3 calls every 20 minutes. anytrip.py swaps them in for its estimates.
+# come from Trafiklab's boards. 4 calls every 20 minutes (Østerport added Dec 2026). anytrip.py swaps them in for its estimates.
 on:
   schedule:
     - cron: "3,23,43 * * * *"
@@ -34,7 +34,7 @@ jobs:
         if: steps.dedupe.outputs.skip != '1'
         env:
           TRAFIKLAB_KEY: ${{ secrets.TRAFIKLAB_KEY }}
-          ONLY_STATIONS: "Kastrup,Ørestad,København H"
+          ONLY_STATIONS: "Kastrup,Ørestad,København H,Østerport"
           ONLY_KIND: arr
         run: |
           python collect.py
@@ -43,6 +43,6 @@ jobs:
         if: steps.dedupe.outputs.skip != '1'
         env:
           TRAFIKLAB_KEY: ${{ secrets.TRAFIKLAB_KEY }}
-          ONLY_STATIONS: "Kastrup,Ørestad,København H"
+          ONLY_STATIONS: "Kastrup,Ørestad,København H,Østerport"
           ONLY_KIND: arr
         run: tools/save.sh "data dk" "data/observations data/delays.json data/stations.json" "python collect.py && python export_delays.py"

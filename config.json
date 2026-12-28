@@ -1,5 +1,5 @@
 {
-  "_comment": "Stations whose departures and arrivals are collected every 10 minutes on weekdays. Data from Trafiklab (CC-BY 4.0).",
+  "_comment": "Stations whose departures and arrivals are collected every 10 minutes on weekdays. Data from Trafiklab (CC-BY 4.0). Østerport added 28 Dec 2026 (the Öresund trains' last stop; collected from then on, no history in KoDa).",
   "stations": [
     "Lund C",
     "Malmö C",
@@ -7,10 +7,12 @@
     "Hyllie",
     "Kastrup",
     "Ørestad",
-    "København H"
+    "København H",
+    "Østerport"
   ],
   "station_ids": {
-    "København H": "860000626"
+    "København H": "860000626",
+    "Østerport": "860000650"
   },
   "train_filter": {
     "agency_contains": [],
